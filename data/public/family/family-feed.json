@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-11-28T07:54:50.805Z",
+ "generatedAt": "2026-11-29T07:32:08.181Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -19,9 +19,9 @@
    "currency": "USD",
    "store": "Wayward City Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714346_200w.jpg",
-   "refCents": 29289,
+   "refCents": 29125,
    "refLabel": "TCGplayer market price",
-   "savingPct": 32
+   "savingPct": 31
   },
   {
    "kind": "deal",
@@ -33,9 +33,9 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 12562,
+   "refCents": 11968,
    "refLabel": "TCGplayer market price",
-   "savingPct": 24
+   "savingPct": 20
   },
   {
    "kind": "deal",
@@ -43,11 +43,11 @@
    "region": "US",
    "title": "Royce - Psycho on the Edge (ILegend)",
    "url": "https://cyberpunkcompare.com/card/royce-psycho-on-the-edge-ilegend-welcome-to-night-city-beta",
-   "cents": 4807,
+   "cents": 4749,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714305_200w.jpg",
-   "refCents": 5500,
+   "refCents": 5433,
    "refLabel": "TCGplayer market price",
    "savingPct": 13
   },
@@ -57,13 +57,13 @@
    "region": "US",
    "title": "Hanako Arasaka - Daughter of the Emperor (ILegend)",
    "url": "https://cyberpunkcompare.com/card/hanako-arasaka-daughter-of-the-emperor-ilegend-welcome-to-night-city-beta",
-   "cents": 16529,
+   "cents": 16286,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714313_200w.jpg",
-   "refCents": 18790,
+   "refCents": 18633,
    "refLabel": "TCGplayer market price",
-   "savingPct": 12
+   "savingPct": 13
   },
   {
    "kind": "deal",
@@ -71,11 +71,25 @@
    "region": "US",
    "title": "Adam Smasher - Ender of Legends (ILegend)",
    "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 8103,
+   "cents": 8044,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8774,
+   "refCents": 8744,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 8
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Welcome to Night City - Retail Booster Box Case",
+   "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box-case",
+   "cents": 57000,
+   "currency": "USD",
+   "store": "Topspot Cards",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
+   "refCents": 61742,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
