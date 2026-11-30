@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-11-29T07:32:08.181Z",
+ "generatedAt": "2026-11-30T08:29:41.366Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -19,9 +19,9 @@
    "currency": "USD",
    "store": "Wayward City Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714346_200w.jpg",
-   "refCents": 29125,
+   "refCents": 28535,
    "refLabel": "TCGplayer market price",
-   "savingPct": 31
+   "savingPct": 30
   },
   {
    "kind": "deal",
@@ -33,9 +33,9 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 11968,
+   "refCents": 11712,
    "refLabel": "TCGplayer market price",
-   "savingPct": 20
+   "savingPct": 18
   },
   {
    "kind": "deal",
@@ -43,11 +43,11 @@
    "region": "US",
    "title": "Royce - Psycho on the Edge (ILegend)",
    "url": "https://cyberpunkcompare.com/card/royce-psycho-on-the-edge-ilegend-welcome-to-night-city-beta",
-   "cents": 4749,
+   "cents": 4728,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714305_200w.jpg",
-   "refCents": 5433,
+   "refCents": 5409,
    "refLabel": "TCGplayer market price",
    "savingPct": 13
   },
@@ -71,11 +71,11 @@
    "region": "US",
    "title": "Adam Smasher - Ender of Legends (ILegend)",
    "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 8044,
+   "cents": 7978,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8744,
+   "refCents": 8672,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   },
@@ -89,7 +89,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 61742,
+   "refCents": 62141,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
