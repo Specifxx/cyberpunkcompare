@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-11-30T08:29:41.366Z",
+ "generatedAt": "2026-12-01T16:11:07.100Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -19,9 +19,9 @@
    "currency": "USD",
    "store": "Wayward City Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714346_200w.jpg",
-   "refCents": 28535,
+   "refCents": 27965,
    "refLabel": "TCGplayer market price",
-   "savingPct": 30
+   "savingPct": 28
   },
   {
    "kind": "deal",
@@ -33,9 +33,9 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 11712,
+   "refCents": 12463,
    "refLabel": "TCGplayer market price",
-   "savingPct": 18
+   "savingPct": 23
   },
   {
    "kind": "deal",
@@ -43,41 +43,13 @@
    "region": "US",
    "title": "Royce - Psycho on the Edge (ILegend)",
    "url": "https://cyberpunkcompare.com/card/royce-psycho-on-the-edge-ilegend-welcome-to-night-city-beta",
-   "cents": 4728,
+   "cents": 4676,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714305_200w.jpg",
-   "refCents": 5409,
+   "refCents": 5380,
    "refLabel": "TCGplayer market price",
    "savingPct": 13
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Hanako Arasaka - Daughter of the Emperor (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/hanako-arasaka-daughter-of-the-emperor-ilegend-welcome-to-night-city-beta",
-   "cents": 16286,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714313_200w.jpg",
-   "refCents": 18633,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 13
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Adam Smasher - Ender of Legends (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 7978,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8672,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 8
   },
   {
    "kind": "deal",
@@ -89,7 +61,35 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 62141,
+   "refCents": 63371,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 10
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Delamain Cab (Brawl Champ)",
+   "url": "https://cyberpunkcompare.com/card/delamain-cab-brawl-champ",
+   "cents": 5060,
+   "currency": "USD",
+   "store": "PunkOuter Games",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733505_200w.jpg",
+   "refCents": 5501,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 8
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Adam Smasher - Ender of Legends (ILegend)",
+   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
+   "cents": 7987,
+   "currency": "USD",
+   "store": "PunkOuter Games",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
+   "refCents": 8681,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
