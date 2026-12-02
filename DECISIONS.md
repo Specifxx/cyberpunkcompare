@@ -2096,3 +2096,12 @@ owner's go (decision card, 1 Dec 07:36 UTC).
 ## 2026-12-02: "Share this deal" button retired
 
 The group-chat share button under the best price (DropShare, 23 Nov) logged 2 shares and 0 visits from its links across all nine card sites from 23 Nov to 2 Dec, including Black Friday and Cyber Weekend. Product & UX rule (24 Nov handover): near zero after Cyber Weekend means remove it to cut clutter (UX guard, Bill 23 Nov). The component and its mount are gone; the text helpers in lib stay (tested, cheap) in case a share idea comes back as a test. The regular Share button is unchanged.
+
+## 2026-12-03: eBay, TCGplayer and Amazon lead the one price table again (owner)
+
+Owner, 2 Dec (all sites): "eBay and TCGplayer should behave exactly like the other store prices … except they have an extra best price tag
+(if they are), are always shown on top, and have coloured buttons." This reverses the 2026-12-02 "cheapest first, marketplaces in a labelled
+block below the stores" (BUG-02, `below` in `PriceTable.tsx`). `lib/price-rows.ts` `display` is again the pinned eBay and TCGplayer rows
+first, then a stale marketplace row, then the stores by delivered total, then out of stock; Amazon (a live price from its own API only, never
+a non-API number) sits right under the last pinned row. The Best price tag stays on the truly cheapest row, whichever it is. Rows keep the
+store layout, cart button, stock age and the "Ad" label; eBay and TCGplayer keep their blue buttons. Links, tags and rel="sponsored" unchanged.
