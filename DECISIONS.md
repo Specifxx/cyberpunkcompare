@@ -2120,3 +2120,11 @@ whether eBay earns more, so it is 50/50 by visitor, not a switch (RiftCompare DE
   `ebay_empty`. The last-day Cyber Monday card is never part of it.
 - Measured with `popup_shown {arm, site, market}` and `popup_click {arm, site, kind}` (3 properties each) and the networks' own
   custom id per placement; read on 6 Dec (first) and 10 Dec (earnings per exposed visitor). Keep eBay: `popupArm()` returns `ebay`.
+
+## 2026-12-03 — A released sealed product asks to be indexed only with two or more stores (engine, from Lorcana Compare)
+
+Ported from Lorcana Compare's entry of the same day (Search Console review after the November core update): `cardAsksIndex`
+lets a released sealed product ask to be indexed only when `SEALED_INDEX_MIN_STORES` (2) stores sell it, unless search
+already finds it or its set is upcoming. Here that takes 6 of 18 sealed pages out of the index and sitemap on 3 Dec. The
+pages stay live, linked, noindex, follow. The same sync brings over Lorcana's 2026-11-29 rule (an unpriced, unlisted
+pre-order sealed page waits for a price, a store or search demand), which had not reached this repo.
