@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-02T21:43:37.547Z",
+ "generatedAt": "2026-12-04T01:10:32.439Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -19,9 +19,9 @@
    "currency": "USD",
    "store": "Wayward City Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714346_200w.jpg",
-   "refCents": 28115,
+   "refCents": 27948,
    "refLabel": "TCGplayer market price",
-   "savingPct": 29
+   "savingPct": 28
   },
   {
    "kind": "deal",
@@ -29,13 +29,13 @@
    "region": "US",
    "title": "Welcome to Night City - Retail Booster Box",
    "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box",
-   "cents": 9499,
+   "cents": 9600,
    "currency": "USD",
-   "store": "War Games USA",
+   "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 12384,
+   "refCents": 11820,
    "refLabel": "TCGplayer market price",
-   "savingPct": 23
+   "savingPct": 19
   },
   {
    "kind": "deal",
@@ -61,7 +61,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 63831,
+   "refCents": 64171,
    "refLabel": "TCGplayer market price",
    "savingPct": 11
   },
@@ -69,13 +69,13 @@
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
-   "title": "Adam Smasher - Ender of Legends (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 7916,
+   "title": "Delamain Cab (Brawl Champ)",
+   "url": "https://cyberpunkcompare.com/card/delamain-cab-brawl-champ",
+   "cents": 4662,
    "currency": "USD",
    "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8560,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733505_200w.jpg",
+   "refCents": 5067,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
