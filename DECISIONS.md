@@ -2178,3 +2178,9 @@ order-by date. The TCGplayer sale card (pop-up) is unchanged. This replaces the 
 2026-12-05, owner (Bill): paid rows blend in as ordinary price rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows.
 
 The eBay, TCGplayer and Amazon rows keep their place above the stores and wear the store rows' button classes. A paid row is never tinted, and the TCGplayer and eBay buttons are no longer coloured apart from the stores'. The "Sponsored" labels on the strips near the table are now "Ad".
+
+## 2026-12-05: Cyberpunk fixes ported into the shared engine; game text moved to site.config.ts; both synced
+
+Cyberpunk's engine-only fixes are now in the shared engine, ported into the Lorcana copy first and then synced to Cyberpunk (the two engine.json
+file lists are identical). Ported from Cyberpunk: the bot-click strip of affiliate parameters (`stripAffiliateParams`), the HEAD probe on `/go`,
+the Fetch TCG match by character name, the delivered-total wording and the paid rows' store-style buttons and Ad tags, and the larger tap targets. Game text moved to `site.config.ts`: `directReferrals` (Lorcana keeps its two Cardboard Hero codes; Cyberpunk has none), `fetchTcg` (game id and foil finish, and Cyberpunk's probe set), `popupSite`, and `christmas.guideHref` / `guideMore`. Lorcana's decisions are kept: no quick view ad carousel (`QuickAds` removed), ads on every page (no `AdRouteGate`, no ad-free paths, `AdFreeSync` deleted), and the TCGplayer data notice in the footer. Cyberpunk's `AdRouteGate`, `QuickAds`, `ad-free-paths` and their tests are removed by the sync. `scripts/probe-lorcana-stores.ts` and `tests/promo-set-copy.test.ts` are Lorcana-only, listed in `engine.json` `exclude`.

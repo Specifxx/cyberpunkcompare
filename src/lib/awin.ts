@@ -17,6 +17,8 @@
  * `<tracking link>?u=<page>&sharedid=<ref>`. Only links of our own Impact accounts are ever used, and TCGplayer keeps
  * its own wrapper (never here).
  */
+import { SITE } from "@/site.config";
+import type { DirectReferral } from "@/lib/site-types";
 import file from "./awin-programmes.json";
 import impactFile from "./impact-programmes.json";
 
@@ -107,6 +109,21 @@ export function awinProgrammeFor(url: string, joined: AwinProgramme[] = JOINED):
   return null;
 }
 
+/** The link with the store's referral code added, or null when no direct programme covers its host (SITE.directReferrals). */
+export function directReferralUrl(url: string, list: DirectReferral[] = SITE.directReferrals ?? []): string | null {
+  const h = hostOf(url);
+  if (!h) return null;
+  const r = list.find((x) => x.code && x.domains.some((d) => h === d || h.endsWith("." + d)));
+  if (!r) return null;
+  try {
+    const u = new URL(url);
+    if (!u.searchParams.has(r.param)) u.searchParams.set(r.param, r.code);
+    return u.toString();
+  } catch {
+    return null;
+  }
+}
+
 /** Awin's clickref allows letters, digits, "-" and "_" (max 50). */
 export function clickref(...parts: (string | number | null | undefined)[]): string {
   return parts
@@ -144,7 +161,7 @@ export function awinUrl(url: string, ref: string, joined: AwinProgramme[] = JOIN
     }
   }
   const p = awinProgrammeFor(url, joined);
-  if (!p) return null;
+  if (!p) return directReferralUrl(url);
   return p.link ? impactDeepLink(p.link, url, ref) : awinDeepLink(p.id, url, ref);
 }
 

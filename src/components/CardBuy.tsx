@@ -41,7 +41,7 @@ export function CardTopBuy({ offers, productId, ebayQuery, checkedAt }: { offers
     <div {...{ [TOP_BUY_ATTR]: "" }} className="mt-3 rounded-lg border border-brand/30 bg-brand/[0.06] p-3 md:hidden">
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
-          <div className="eyebrow">Cheapest in {MARKET_LABEL[market]}</div>
+          <div className="text-xs font-semibold uppercase tracking-wide text-muted">Cheapest in {MARKET_LABEL[market]}</div>
           <div className="text-lg font-bold tabular-nums text-fg">{money(totalCents(best), best.currency)}</div>
           <div className="truncate text-xs text-muted">at {sourceName(best)} · {money(best.cents, best.currency)} item{postage(best)}</div>
           <StockAge at={best.checkedAt ?? checkedAt} />

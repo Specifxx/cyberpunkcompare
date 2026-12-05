@@ -153,7 +153,13 @@ export const SITE: SiteConfig = {
   christmas: {
     headline: "Holiday run in Night City",
     blurb: "booster boxes and starter decks to gift, cheapest store first",
+    guideHref: "/black-friday",
+    guideMore: " · Cyberpunk TCG sealed deals, cheapest store first",
   },
+  // Fetch TCG's Australian partner feed (its game id, and the name of its foil finish); the ops monitor reads its probe cards from
+  // the main set.
+  fetchTcg: { gameId: "cyber", foilFinish: "Foil", probeSet: "^Welcome to Night City" },
+  popupSite: "cyb",
 
   stores: STORES,
   // The whole Compare Empire family, card games first (DECISIONS.md "Every
