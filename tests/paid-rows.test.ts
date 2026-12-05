@@ -24,9 +24,10 @@ test("the in-page ad block and the phone dock carry eBay and TCGplayer only, nev
   assert.doesNotMatch(read("InlineAds.tsx"), /amazon/i);
 });
 
-test("TCGplayer's pinned button is blue (owner, 2026-11-12)", () => {
+test("TCGplayer's row wears the store rows' button, not a blue one (owner, 2026-12-05: paid rows blend in)", () => {
   const src = readFileSync(new URL("../src/components/PriceTable.tsx", import.meta.url), "utf8");
-  assert.match(src, /"btn-tcg px-3 py-1\.5"/);
+  assert.doesNotMatch(src, /"btn-tcg px-3 py-1\.5"/);
+  assert.doesNotMatch(src, /"btn-ad px-3 py-1\.5"/);
 });
 
 test("TCGplayer's converted price carries no ≈ mark (owner, 2026-11-13)", () => {

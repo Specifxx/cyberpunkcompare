@@ -70,7 +70,7 @@ export function QuickAds({ ads, adSearch }: AdPayload) {
   if (!showEbay && !showTcg) return null;
   const sm = searchMarketOf(market);
   return (
-    <aside data-ad aria-label="Sponsored listings on eBay and TCGplayer" className="grid gap-3 rounded-xl border border-ink-700/60 p-3">
+    <aside data-ad aria-label="Ad: listings on eBay and TCGplayer" className="grid gap-3 rounded-xl border border-ink-700/60 p-3">
       {showEbay && (
         <Row
           brand="eBay"
