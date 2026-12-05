@@ -34,3 +34,11 @@ test("TCGplayer's converted price carries no ≈ mark (owner, 2026-11-13)", () =
   const src = readFileSync(new URL("../src/components/PriceTable.tsx", import.meta.url), "utf8");
   assert.match(src, /o\.source === "tcgplayer" \? "" : "≈ "/);
 });
+
+test("paid buttons in the sticky bar, sealed quick-buy and the nudges are ordinary store buttons (owner, 2026-12-05)", () => {
+  const read = (f: string) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
+  assert.doesNotMatch(read("CardBuy.tsx"), /#0064d2|btn-buy px-4/);
+  assert.doesNotMatch(read("SealedQuickBuy.tsx"), /btn-buy/);
+  for (const f of ["ReturnNudge.tsx", "LeaveNudge.tsx"]) assert.doesNotMatch(read(f), /btn-tcg|btn-primary min-h-10 px-3 py-1\.5">eBay/);
+  assert.doesNotMatch(read("GutterAds.tsx"), /aria-label="Sponsored/);
+});
