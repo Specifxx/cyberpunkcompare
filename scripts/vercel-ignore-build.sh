@@ -57,7 +57,8 @@ DATA_RELEASE_RE='^(data: (daily |weekly )?prices|data: prices|Card prices:|DexCo
 recent_production_build() {
   printf '%s' "$subject" | grep -qE -- "$DATA_RELEASE_RE" && return 1
   local gap_hours="$MIN_GAP_HOURS"
-  # [owner-now] (owner, 2026-11-30: ignore the deploy limit for the Cyber Monday push): skips the gap for one release. Only when the owner says so.
+  # [owner-now] (owner, 2026-11-28 and 2026-11-30: "have all of them sooner"): the owner's own
+  # override for one release that cannot wait for the 8-hour floor. Only when the owner says so.
   printf '%s' "$subject" | grep -qiF -- '[owner-now]' && return 1
   printf '%s' "$subject" | grep -qiF -- '[urgent]' && gap_hours="$URGENT_MIN_GAP_HOURS"
   local prev="${VERCEL_GIT_PREVIOUS_SHA:-}" prev_ts now

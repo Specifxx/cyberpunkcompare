@@ -9,18 +9,17 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "@/components/Link";
 import type { Market, Offer } from "@/lib/site-types";
-import { PriceTable } from "./PriceTable";
 import dynamic from "next/dynamic";
+import { PriceTable } from "./PriceTable";
 import type { Series } from "@/lib/series";
 
-// Loaded only when a panel has history to draw: the chart's code is not in the page's first load.
+// Loaded only when a panel has a series to draw: the chart's code is not in the page's first load.
 const PriceHistory = dynamic(() => import("./PriceHistory").then((m) => m.PriceHistory), { ssr: false });
 import { ShareButton } from "./ShareButton";
 import { closeQuickViewUrl, onQuickViewHistory, openQuickViewUrl } from "@/lib/quick-view-url";
 
 import type { FetchRows } from "@/lib/fetchtcg";
 import type { CardAds } from "@/lib/card-ads";
-import { QuickAds } from "./QuickAds";
 interface Head {
   slug: string;
   name: string;
@@ -31,8 +30,9 @@ interface Data {
   id: number;
   offers: Offer[];
   fx: Record<string, number>;
-  /** The price history chart's lines (absent in a response the CDN kept from before). */
+  /** The daily price series; absent in a response the CDN kept from before. */
   history?: Series;
+  /** The cheapest store price per market, and the data's last day (absent in an older cached response). */
   lows?: Record<string, Series>;
   through?: number;
   /** When the prices were last checked (Meta.updatedAt): the rows show "In stock as of …" from it (BUG-08). */
@@ -185,17 +185,16 @@ export function QuickView() {
             <Skeleton />
           ) : data ? (
             <>
+              {/* No ad box above the rows (owner, 2026-12-05): eBay and TCGplayer are ordinary rows at the top of the price table. */}
               <PriceTable offers={data.offers} fx={data.fx} productId={data.id} page="quickview" maxRows={10} amazon={data.amazon} tableId={null} fetchTcg={data.fetchTcg ?? null} image={data.img} cartTitle={data.name} checkedAt={data.checkedAt ?? null} />
-              {/* The eBay + TCGplayer ad pair sits below the prices (mobile test BUG-02: the cheapest store leads). Never Amazon here. */}
-              {data.ads && data.adSearch && <div className="mt-4"><QuickAds ads={data.ads} adSearch={data.adSearch} /></div>}
             </>
           ) : (
             <p className="rounded-xl border border-ink-700/60 p-4 text-sm text-muted">Prices did not load. The full page has every price.</p>
           )}
-          {/* The price history under the rows (owner, 2026-11-19: OP Compare's two-line chart, in the quick view too). */}
-          {data && data !== "loading" && ((data.history?.length ?? 0) >= 2 || Object.keys(data.lows ?? {}).length > 0) && (
-            <div className="mt-4 rounded-xl border border-ink-700 p-3 [min-height:12rem]">
-              <PriceHistory tcg={data.history} lows={data.lows} fx={data.fx} through={data.through ?? Math.floor(Date.now() / 86_400_000)} days={365} compact />
+          {/* The price history sits below the rows (owner, 2026-11-17: moved from the top); the rows above it are untouched. */}
+          {got && ((got.history?.length ?? 0) >= 2 || Object.keys(got.lows ?? {}).length > 0) && (
+            <div className="mt-4 shrink-0 rounded-xl border border-ink-700 p-3 [min-height:12rem]">
+              <PriceHistory tcg={got.history} lows={got.lows} fx={got.fx} through={got.through ?? Math.floor(Date.now() / 86_400_000)} days={365} compact />
             </div>
           )}
         </div>

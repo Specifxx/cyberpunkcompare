@@ -53,11 +53,11 @@ export function decodeOffer(t: OfferTuple): Offer | null {
     cents,
     inStock: (flags & 1) === 1,
     preorder: (flags & 2) === 2 || undefined,
+    stale: (flags & 4) === 4 || undefined,
     url,
     title: "",
     printing: printing || undefined,
     shippingCents: ship ?? null,
     checkedAt: checkedAt || undefined,
-    stale: (flags & 4) === 4 || undefined,
   };
 }
