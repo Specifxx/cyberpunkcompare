@@ -2214,3 +2214,16 @@ connected with Stripe". He approved the prices the same day.
 - One advertisers' box above the footer (`SponsorAds`), drawn in the browser from that feed, nothing while there are no
   ads: Bronze on browse pages, Silver also on the home page, Gold also on product pages and first. Always labelled Ad,
   never in a price table, never a best price or a deal, never changing store order.
+
+## 2026-12-07: Ready for the December core update: "Is it worth it?" is written from each product's own data
+
+Owner, 7 Dec: "we need to be well prepared for the next core update" (Google pre-announced a December 2026 core update on 24 Nov).
+November's update erased card pages of 1,000 to 2,500 visible characters across the network (this site's card pages earn 54
+impressions in 90 days from 148 sitemap URLs) and kept the ones carrying their own data.
+
+- The card page's one-sentence "Is it worth it?" is now `lib/buyer-read.ts` (`buyerRead`, a copy of YGO Compare's file of 23 Nov,
+  pure, `tests/buyer-read.test.ts`): where to buy by market, stock depth, the tracked price range with dates, the set's release.
+  Nothing is asserted without data on that render; no currency is converted; eBay, TCGplayer and Amazon are never counted as
+  stores. Server HTML; no URL, title or robots change. An engine file, byte-identical with Lorcana Compare's.
+- The network's daily core update watch and playbook live in `Specifxx/TCGEmpire` (`core-update-watch.yml`,
+  `docs/core-update-playbook.md`): nothing structural ships here while an update is rolling out.
