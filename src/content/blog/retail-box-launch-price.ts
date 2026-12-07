@@ -23,6 +23,7 @@ export const post: Post = {
 <p>The Beta box (36 packs, sold to Kickstarter backers and launch stores) is a different product and sells for well over twice as much. A listing that says Beta, 36 packs or Kickstarter is the Beta box; see <a href="/blog/cyberpunk-tcg-beta-vs-retail-booster-box">Beta vs Retail</a> before you pay.</p>
 
 <h2>Find today's cheapest box</h2>
+<p>A month on: <a href="/blog/cyberpunk-tcg-retail-booster-box-price-now">is now a good time to buy a Retail box?</a> Buying a present: <a href="/blog/cyberpunk-tcg-gift-guide-what-to-buy">the gift guide</a>.</p>
 <p>Prices move every day. The <a href="/card/welcome-to-night-city-retail-booster-box">Retail booster box page</a> lists every store's price in your currency, cheapest in stock first, with pre-orders and sold-out stores marked, and the <a href="/sealed/booster-box">booster box list</a> puts both boxes side by side. Remember to add postage: the cheapest box is not always the cheapest delivered.</p>
 `,
   faq: [
