@@ -2192,6 +2192,12 @@ PR 278 (6 Dec) dropped the left rail, which was the only place the logo and home
 row fits). On a phone the wordmark shows its first word below 440px (it was clipped mid-word), and the product page's title row wraps so
 "Share · get a deal" drops under the name (the name was one word a line beside it). Engine files, byte-identical in the sister repo.
 
+## 2026-12-07: Two blog posts on what buyers are clicking (owner: more guides on every site)
+
+`/blog/cyberpunk-tcg-gift-guide-what-to-buy` and `/blog/cyberpunk-tcg-retail-booster-box-price-now`, picked from the 7-day buy clicks
+in `data/demand.json` (the Retail box, then the Beta box). Every figure is a price token; pack counts are the ones the pack-count post
+already states. Site-only content, not engine files; the launch-week post links both.
+
 ## 2026-12-07 — Advertise with us: Bronze, Silver and Gold packages for companies
 
 Owner: "an advertise with us page and tiers for companies ... priced appropriately for pretty much all of our websites ...
