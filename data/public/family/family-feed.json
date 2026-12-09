@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-08T10:59:32.861Z",
+ "generatedAt": "2026-12-09T11:30:56.538Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -27,13 +27,27 @@
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
+   "title": "Adam Smasher - Ender of Legends (ILegend)",
+   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
+   "cents": 7425,
+   "currency": "USD",
+   "store": "PunkOuter Games",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
+   "refCents": 8510,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 13
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
    "title": "Welcome to Night City - Retail Booster Box Case",
    "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box-case",
    "cents": 57000,
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 64171,
+   "refCents": 64222,
    "refLabel": "TCGplayer market price",
    "savingPct": 11
   },
@@ -62,20 +76,6 @@
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733492_200w.jpg",
    "refCents": 6285,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 8
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Adam Smasher - Ender of Legends (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 7835,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8516,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
