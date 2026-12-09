@@ -77,9 +77,9 @@ the stores' own, hotlinked. Keep the not-affiliated line in the footer,
 ## eBay
 
 Cyberpunk Compare has its OWN eBay app (owner, 2026-11-01), not the one
-Gundam, Lorcana and YGO share. Since 2026-11-10 (owner) BandaiCompare and
-MotorCompare ride it too: MotorCompare 3,300, BandaiCompare 1,000, this site
-`SITE.ebay.dailyBudget` 600 calls a day (the three must total 4,900 or less),
+Gundam, Lorcana and YGO share. Since 2026-12-09 (owner: give the paused sites'
+spare calls to MTG Compare) it is MTG Compare 4,200, BandaiCompare 0 and this site
+`SITE.ebay.dailyBudget` 600 calls a day (together 4,800 or less; MotorCompare is paused),
 counted in `data/state/ebay-usage.json`. Cards under $10 get no call; every
 sealed product does. Sealed first (owner, 2026-11-19): every sealed product, most
 clicked first, is planned before any card (`sealedFirst`); cards get what is left. The split between eBay sites is `SITE.ebay.marketShares` (owner's
