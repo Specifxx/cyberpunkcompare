@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-09T11:30:56.538Z",
+ "generatedAt": "2026-12-10T14:32:42.783Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -33,7 +33,7 @@
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8510,
+   "refCents": 8495,
    "refLabel": "TCGplayer market price",
    "savingPct": 13
   },
@@ -47,7 +47,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 64222,
+   "refCents": 64242,
    "refLabel": "TCGplayer market price",
    "savingPct": 11
   },
@@ -76,6 +76,20 @@
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733492_200w.jpg",
    "refCents": 6285,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 8
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Panam Palmer - Strength Through Family (ISecret)",
+   "url": "https://cyberpunkcompare.com/card/panam-palmer-strength-through-family-isecret",
+   "cents": 42260,
+   "currency": "USD",
+   "store": "PunkOuter Games",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729851_200w.jpg",
+   "refCents": 45935,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
