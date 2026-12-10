@@ -174,7 +174,6 @@ export const STORES: StoreConfig[] = [
   { key: "thegamescapital", name: "Good Games", base: "https://thegamescapital.com.au", market: "AU", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "3mana", name: "3 Mana CA", base: "https://3mana.ca", market: "CA", collections: ["cyberpunk-welcome-to-night-city-beta"], kind: "singles" },
   { key: "borealgaming", name: "Boreal Gaming & Cards", base: "https://borealgaming.com", market: "CA", collections: ["cyberpunk-tcg-booster-boxes-decks-cards","cyberpunk-tcg-events-tickets"], kind: "both" },
-  { key: "boutiqueartefact", name: "Boutique L'Artefact", base: "https://boutiqueartefact.com", market: "CA", collections: ["cyberpunk-single","cyberpunk-tcg"], kind: "both" },
   { key: "darkcrystalcards", name: "Dark Crystal Cards", base: "https://darkcrystalcards.com", market: "CA", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "desertcitygames", name: "Desert City Games", base: "https://desertcitygames.ca", market: "CA", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "emmettstoystop", name: "Emmett's ToyStop", base: "https://emmettstoystop.com", market: "CA", collections: ["cyberpunk-tcg"], kind: "sealed" },
