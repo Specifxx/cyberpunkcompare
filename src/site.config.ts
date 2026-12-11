@@ -35,6 +35,7 @@ export const SITE: SiteConfig = {
   ownerEmail: "bill.jyang101@gmail.com",
 
   priceAlerts: true,
+  storeSpotlight: true,
   // This site's own invite to the Discord hub (lands in #more-tcgs, the hub's room for Cyberpunk and the other games; game-first rooms, 2026-11-26). Shown on the Hot 100 strip.
   discordInvite: "https://discord.gg/gvRKMSq2Ym",
   // The phone bottom nav (components/BottomNav.tsx, DECISIONS.md 2026-11-18): "optin" = only a visitor who opens any page with ?bn=1
