@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "site": "cyberpunkcompare.com",
+ "at": "2026-12-12T06:06:05.185Z",
+ "overall": "warn",
+ "checks": [
+  {
+   "name": "Live site",
+   "status": "ok",
+   "detail": "200"
+  },
+  {
+   "name": "Live prices age",
+   "status": "ok",
+   "detail": "live prices 15h old (daily release)"
+  },
+  {
+   "name": "A card page",
+   "status": "ok",
+   "detail": "200"
+  },
+  {
+   "name": "Best Basket shipping",
+   "status": "ok",
+   "detail": "194 of 255 stores measured, 15h old"
+  },
+  {
+   "name": "Daily price import",
+   "status": "ok",
+   "detail": "14.9h old"
+  },
+  {
+   "name": "Store imports",
+   "status": "warn",
+   "detail": "vaultcollectables: 0 matched; lamoodcomics: 0 matched; cardcollector: 0 matched; goosegames: 0 matched; loufoque: 0 matched; lagildastore: 0 matched; nordiclegends: 0 matched; 1collectiblestcg: 0 matched; grimdice: 0 matched; boardgamesdallas: 0 matched; gamersguildaz: 0 matched; evvgamingguild: 0 matched; kryptonitekollectibles: 0 matched; magessanctum: 0 matched; stateofcomics: 0 matched; wolcowgaming: 0 matched; azcardtrading: 0 matched; exchangeplayinvest: https://exchangeplayinvest.com/collections/cyberpunk-tcg/products.json?limit=250&page=1&country=ES: HTTP 401 ; tcggarden: 0 matched; battlebearsb: 0 matched; manamarket: 0 matched; outpostbrussels: 0 matched; pelikrypta: 0 matched; versusgamecenter: 0 matched; impactleaguetcg: https://impactleaguetcg.co.uk/collections/cyberpunk/products.json?limit=250&page=1&country=GB: HTTP 401 ; 4gsgames: 0 matched; mysterymtg: 0 matched; pullbighits: 0 matched; recessgames: 0 matched"
+  },
+  {
+   "name": "eBay budget",
+   "status": "ok",
+   "detail": "464/600 calls on 2026-12-11, 116 eligible"
+  },
+  {
+   "name": "Family feed",
+   "status": "ok",
+   "detail": "6 items, 14.9h old; 9 sister feeds (rift, op, dex, mtg, gundam, lorcana, ygo, bandai, sealed)"
+  },
+  {
+   "name": "Amazon ASIN finder",
+   "status": "ok",
+   "detail": "AU: ok, 2 ASINs, 15h ago; CA: ok, 0 ASINs, 15h ago; EU: ok, 0 ASINs, 15h ago; UK: ok, 0 ASINs, 15h ago; US: ok, 4 ASINs, 15h ago"
+  },
+  {
+   "name": "Fetch TCG row",
+   "status": "warn",
+   "detail": "none of 6 probe cards shows a Fetch TCG row: FETCH_TCG_API_KEY missing in Vercel, the feed not read at the last build, or no stock at Fetch"
+  }
+ ]
+}
