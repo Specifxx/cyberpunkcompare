@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-12T14:52:55.238Z",
+ "generatedAt": "2026-12-13T13:32:23.194Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -43,13 +43,13 @@
    "region": "US",
    "title": "Jackie Welles - Mama's Favorite (ILegend)",
    "url": "https://cyberpunkcompare.com/card/jackie-welles-mamas-favorite-ilegend",
-   "cents": 4398,
+   "cents": 4303,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/729833_200w.jpg",
-   "refCents": 4780,
+   "refCents": 4740,
    "refLabel": "TCGplayer market price",
-   "savingPct": 8
+   "savingPct": 9
   },
   {
    "kind": "deal",
@@ -71,11 +71,11 @@
    "region": "US",
    "title": "Kerry Eurodyne - The Last Rockerboy (Brawl Champ)",
    "url": "https://cyberpunkcompare.com/card/kerry-eurodyne-the-last-rockerboy-brawl-champ",
-   "cents": 5781,
+   "cents": 4773,
    "currency": "USD",
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733492_200w.jpg",
-   "refCents": 6285,
+   "refCents": 5188,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   },
