@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-15T03:00:44.488Z",
+ "generatedAt": "2026-12-15T19:36:42.990Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -41,29 +41,29 @@
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
-   "title": "Jackie Welles - Mama's Favorite (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/jackie-welles-mamas-favorite-ilegend",
-   "cents": 4292,
+   "title": "Rogue Amendiares - Preem Solo (ILegend)",
+   "url": "https://cyberpunkcompare.com/card/rogue-amendiares-preem-solo-ilegend",
+   "cents": 4234,
    "currency": "USD",
    "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729833_200w.jpg",
-   "refCents": 4665,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729830_200w.jpg",
+   "refCents": 4630,
    "refLabel": "TCGplayer market price",
-   "savingPct": 8
+   "savingPct": 9
   },
   {
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
-   "title": "Delamain Cab (Brawl Champ)",
-   "url": "https://cyberpunkcompare.com/card/delamain-cab-brawl-champ",
-   "cents": 4662,
+   "title": "Jackie Welles - Mama's Favorite (ILegend)",
+   "url": "https://cyberpunkcompare.com/card/jackie-welles-mamas-favorite-ilegend",
+   "cents": 4262,
    "currency": "USD",
    "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733505_200w.jpg",
-   "refCents": 5067,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729833_200w.jpg",
+   "refCents": 4665,
    "refLabel": "TCGplayer market price",
-   "savingPct": 8
+   "savingPct": 9
   },
   {
    "kind": "deal",
