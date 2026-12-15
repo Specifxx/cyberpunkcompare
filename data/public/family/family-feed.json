@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-14T14:13:43.537Z",
+ "generatedAt": "2026-12-15T03:00:44.488Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -33,7 +33,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 64194,
+   "refCents": 64094,
    "refLabel": "TCGplayer market price",
    "savingPct": 11
   },
@@ -41,13 +41,13 @@
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
-   "title": "Rogue Amendiares - Preem Solo (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/rogue-amendiares-preem-solo-ilegend",
-   "cents": 4309,
+   "title": "Jackie Welles - Mama's Favorite (ILegend)",
+   "url": "https://cyberpunkcompare.com/card/jackie-welles-mamas-favorite-ilegend",
+   "cents": 4292,
    "currency": "USD",
    "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729830_200w.jpg",
-   "refCents": 4684,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729833_200w.jpg",
+   "refCents": 4665,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   },
