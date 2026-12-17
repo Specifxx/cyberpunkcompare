@@ -32,6 +32,8 @@ export const post: Post = {
 </ul>
 <p>We don't call either deck stronger: WeirdCo's launch is days old and there is no tournament data to rank them yet, so we'd rather say nothing than guess.</p>
 
+<p>Not sure a deck is the right first buy? <a href="/blog/cyberpunk-tcg-pre-release-kit-vs-starter-deck-vs-booster-box">Pre-Release Kit vs starter deck vs booster box</a> compares all three ways in.</p>
+
 <h2>Display boxes</h2>
 <p>If you are buying for a store or a group, each deck also comes as a display. See the <a href="/card/starter-deck-display-the-heist-retail">The Heist display</a> and <a href="/card/starter-deck-display-embracing-power-retail">Embracing Power display</a> pages for current store prices; far fewer stores list these.</p>
 

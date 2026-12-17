@@ -12,5 +12,7 @@ import { post as packs } from "./packs-in-a-box";
 import { post as starterDecks } from "./starter-decks";
 import { post as giftGuide } from "./gift-guide";
 import { post as retailNow } from "./retail-box-month-in";
+import { post as startCompare } from "./pre-release-kit-vs-starter";
+import { post as setTwo } from "./burn-bright-set-2";
 
-export const POSTS: Post[] = [giftGuide, retailNow, starterDecks, packs, cardList, legends, blackFriday, retailLaunch, mostExpensive, betaMarket, betaVsRetail, releaseDate, rarities];
+export const POSTS: Post[] = [startCompare, setTwo, giftGuide, retailNow, starterDecks, packs, cardList, legends, blackFriday, retailLaunch, mostExpensive, betaMarket, betaVsRetail, releaseDate, rarities];
