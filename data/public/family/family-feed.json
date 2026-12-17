@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-16T11:47:56.197Z",
+ "generatedAt": "2026-12-17T05:57:05.127Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -33,21 +33,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 63241,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 10
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Rogue Amendiares - Preem Solo (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/rogue-amendiares-preem-solo-ilegend",
-   "cents": 4201,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729830_200w.jpg",
-   "refCents": 4600,
+   "refCents": 62317,
    "refLabel": "TCGplayer market price",
    "savingPct": 9
   },
@@ -76,6 +62,20 @@
    "store": "PunkOuter Games",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/733492_200w.jpg",
    "refCents": 5188,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 8
+  },
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Welcome to Night City - Retail Booster Box",
+   "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box",
+   "cents": 9499,
+   "currency": "USD",
+   "store": "Flipside Gaming",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
+   "refCents": 10284,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   },
