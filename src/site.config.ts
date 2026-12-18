@@ -13,7 +13,7 @@ export const SITE: SiteConfig = {
   wordmark: ["CYBERPUNK", "COMPARE"],
   game: "Cyberpunk TCG",
   gameShort: "Cyberpunk TCG",
-  guideExamples: ["Johnny Silverhand", "Booster Box", "Starter Deck"],
+  guideExamples: ["Booster Box", "Booster Box Case", "Starter Deck"],
   domain: "cyberpunkcompare.com",
   // The bare domain is the address (owner, 2026-11-01: cyberpunkcompare.com).
   apexHost: true,
@@ -72,6 +72,10 @@ export const SITE: SiteConfig = {
   // The low-traction cull (owner, 2026-11-07): cards under $1 leave the catalogue once their set is
   // 120 days old (none is yet); any card page Search Console shows people finding stays.
   catalogMinCardCents: 100,
+
+  // Sealed only (owner, 2026-12-18: "move all our card game sites except riftcompare to the dex/mtg engine pls and focus on sealed
+  // products"): boxes, cases and decks, like DexCompare and MTG Compare. Card URLs 301 to their set (data/public/culled.json).
+  sealedOnly: true,
   numberStyle: "plain",
   // The first set exists twice under the same names: "Welcome to Night City -
   // Beta" (Kickstarter, 36-pack boxes) and "- Retail" (24-pack boxes, 6 Nov

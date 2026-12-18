@@ -30,7 +30,7 @@ export const post: Post = {
 <p>The full comparison: <a href="/blog/cyberpunk-tcg-beta-vs-retail-booster-box">Beta vs Retail booster box</a>. A listing that says Beta, 36 packs or Kickstarter is the Beta box; check before you pay.</p>
 
 <h2>They want one card, not packs</h2>
-<p>Buy the single. The dearest cards are listed, with today's price, in <a href="/blog/most-expensive-cyberpunk-tcg-cards">the most expensive Cyberpunk TCG cards</a>, and you can check any price against every store with the <a href="/tools/is-this-a-good-price">is this a good price? tool</a>.</p>
+<p>Buy the single. TCGplayer prices every single, and you can check any price against every store with the <a href="/tools/is-this-a-good-price">is this a good price? tool</a>.</p>
 
 <h2>Before you order</h2>
 <ul>
