@@ -15,6 +15,8 @@ import { sourceNameServer } from "@/lib/sources";
 import { MARKETS, MARKET_LABEL, type Market, type Offer } from "@/lib/site-types";
 import { shortName } from "@/lib/names";
 import { caseFor } from "@/lib/case-link";
+import { CaseLine } from "@/components/CaseLine";
+import { sealedTier } from "@/lib/sealed-rank";
 import { PriceTable } from "@/components/PriceTable";
 import { VaultOwn } from "@/components/vault/VaultOwn";
 import { PriceAlert } from "@/components/PriceAlert";
@@ -245,6 +247,9 @@ export default function CardPage({ params }: { params: { slug: string } }) {
               <CheckedAgo at={m?.updatedAt} />
             </div>
 <PriceTable offers={e.offers} fx={m?.fx ?? { USD: 1 }} productId={p.id} page="card" amazon={amazon} fetchTcg={fetchTcg} image={p.image ? imageAt(p.image, "200w") : null} product={`${name}${p.number ? ` ${p.number}` : ""}`} checkedAt={m?.updatedAt ?? null} />
+              {sameSetCase && sealedTier(p.sealedType ?? "") === 1 && (
+                <CaseLine input={{ box: { priceCents: ref ?? null }, kase: { id: sameSetCase.id, name: sameSetCase.name, tcgUrl: sameSetCase.tcgUrl, priceCents: caseCents ?? null } }} />
+              )}
               {options.length > 0 && <SetOption options={options} />}
               {sameSetCase && (
                 <Link href={`/card/${sameSetCase.slug}`} prefetch={false} data-case-link=""
