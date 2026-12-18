@@ -1,6 +1,7 @@
 // Guide thumbnails show real products and cards (owner, 2026-12-17: "thumbnails should feature actual products and characters"):
 // up to three TCGplayer product photos per post, hotlinked (images are TCGplayer's own, never copied). Ids are TCGplayer product ids
-// from the catalogue. A post with no entry keeps its drawn cover (public/blog).
+// from the catalogue. EVERY post needs photos (owner, 2026-12-18: "all the guides we output have an image thumbnail of an actual
+// product or card"); tests/blog-photos.test.ts fails a post without. The first photo is also the post's link preview (og:image).
 export const BLOG_PHOTOS: Record<string, number[]> = {
   "cyberpunk-tcg-beta-prices-before-retail-release": [714346, 714330, 714331],
   "cyberpunk-tcg-beta-vs-retail-booster-box": [714494, 714495],
@@ -21,4 +22,9 @@ export const BLOG_PHOTOS: Record<string, number[]> = {
 
 export function blogPhotoUrls(slug: string): string[] {
   return (BLOG_PHOTOS[slug] ?? []).map((id) => `https://tcgplayer-cdn.tcgplayer.com/product/${id}_in_1000x1000.jpg`);
+}
+
+/** The post's link preview: its first real product photo, never a drawn cover. */
+export function blogOgPhoto(slug: string): string | undefined {
+  return blogPhotoUrls(slug)[0];
 }
