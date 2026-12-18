@@ -2416,3 +2416,12 @@ built across the network in one pass; RiftCompare TCGEmpire #1104 holds the read
   `<head>` before paint with the Vercel Analytics queue so on-load events are not dropped). Event `bx` k=<arm>:seen|sealed|buy|paid|case;
   `buy_tier` {k, placement} beside `buy_click`, which is already at Vercel's property cap. `.bx-only` blocks are hidden for the hold arm.
 - Read: TCGEmpire `lib/earnings/experiments.ts` line `bx-all` (sequential); remove anything whose paid clicks per visitor fall.
+## 2026-12-18: The case line under a booster box's prices (boxes and cases programme, W2)
+
+Owner, 18 Dec: "boxes and cases everywhere". A booster box page whose set has its own case (`lib/case-link.ts`) gets ONE quiet line
+under the price table from 2 Jan 2027 (`components/CaseLine.tsx`): "Case of N: US$X at TCGplayer (≈ US$Y a box) · Ad", or the
+case's name when its title states no count (`caseCount`, never guessed). US$ because TCGplayer sells in US$ only; the server
+HTML is the same for every market. It is `bx-only`, so the programme's 20% holdout never sees it and the 16 Jan read
+(Rift Compare's `bx-all` line) measures it; no separate A/B. A tracked /go link (placement `case-line`, tier `case`), never the
+cheapest, never JSON-LD, an alert or the feed. Remove rule (plan section 10): paid clicks per visitor not up in the on arm, or
+buy clicks down, by 16 Jan: remove.
