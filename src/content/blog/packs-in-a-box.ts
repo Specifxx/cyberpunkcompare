@@ -28,7 +28,7 @@ export const post: Post = {
 <p>Both boxes hold the same 172 cards; Beta cards carry a B before the number and sell for more as the first printing. A listing that says Beta, 36 packs or Kickstarter is the Beta box. The full comparison is in <a href="/blog/cyberpunk-tcg-beta-vs-retail-booster-box">Beta vs Retail booster box</a>.</p>
 
 <h2>What is in the packs</h2>
-<p>WeirdCo has not published pull rates, so we don't guess them. What we can show is what the cards are worth: commons and uncommons sell for cents, while the 18 Iconic Legends start around US$45 and the four Iconic Secrets at US$600. The <a href="/blog/cyberpunk-tcg-card-list-prices">card list with prices</a> breaks the set down by rarity.</p>
+<p>WeirdCo has not published pull rates, so we don't guess them. What we can show is what the cards are worth: commons and uncommons sell for cents, while the 18 Iconic Legends start around US$45 and the four Iconic Secrets at US$600. <a href="/blog/cyberpunk-tcg-rarities-explained">The rarities explained</a> says what each one means.</p>
 
 <h2>Today's price</h2>
 <p>These numbers move every day. The <a href="/card/welcome-to-night-city-retail-booster-box">Retail box</a>, <a href="/card/welcome-to-night-city-beta-booster-box">Beta box</a> and <a href="/card/welcome-to-night-city-retail-booster-pack">Retail pack</a> pages compare every store in your currency, cheapest in stock first. Add postage before you decide: the cheapest box is not always the cheapest delivered.</p>

@@ -2387,3 +2387,18 @@ checkout would refuse never gets a checkout button: their plan reads "Your curre
 (an in-place Stripe update through the same route, never a second subscription), anything else opens billing. A pass holder,
 whom checkout accepts, keeps the ordinary buttons and the price-rise note; nobody already paying sees that note. Passes a member
 cannot buy show as prices only. `tests/premium-member-plans.test.ts`; RiftCompare DECISIONS.md, 2026-12-17.
+
+## 2026-12-18 — Dex / MTG engine look, and sealed only
+
+Owner, 18 Dec: "move all our card game sites except riftcompare to the dex/mtg engine pls and focus on sealed products". Cyberpunk
+Compare leaves the shared card engine (Lorcana Compare left the same day; BandaiCompare is only a feed now) and takes the Dex / MTG
+presentation by applying Lorcana Compare's port (lorcanacompare #379, itself Gundam Compare `main` 3e5650e) to this repo, whose engine
+files were byte-identical to Lorcana's but for the rarity grid. Cyberpunk's yellow and cyan replace Lorcana's gold and amethyst in the
+tokens; `src/content/site.css` (the neon dressing) still loads on top. Kept as they were: the takeover kit (boxes and cases first),
+Premium, sign-in, the case link, the ad architecture, the EPN customid and the TCGplayer Impact tags, the daily `[deploy]` data release.
+`engine.json`, `scripts/engine-sync.sh` and `scripts/engine-drift.ts` are gone.
+- Sealed only (`SITE.sealedOnly`): the next import culls every card into `data/public/culled.json` and `/card/<card>` 301s to its set
+  or `/sealed`. Card hubs, card tools and three card-price posts (the most expensive cards, the card list with prices, the Legends
+  prices) 301 from `next.config.js` (`RETIRED`, 9 rules). `/cards` stays as the noindex search page. `tests/sealed-only.test.ts`.
+- Prices go live without a release (`scripts/publish-live-data.sh`, `/api/live-data`, the CDN tag `prices`).
+- Read: buy and paid clicks, TCGplayer and eBay earnings and Google clicks 7 and 14 days after the release against the 14 days before.
