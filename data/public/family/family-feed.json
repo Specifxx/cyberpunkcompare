@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-17T05:57:05.127Z",
+ "generatedAt": "2026-12-18T05:28:09.143Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -13,15 +13,15 @@
    "kind": "deal",
    "cluster": "cards",
    "region": "US",
-   "title": "Adam Smasher - Ender of Legends (ILegend)",
-   "url": "https://cyberpunkcompare.com/card/adam-smasher-ender-of-legends-ilegend",
-   "cents": 7402,
+   "title": "Welcome to Night City - Retail Booster Box",
+   "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box",
+   "cents": 9499,
    "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729822_200w.jpg",
-   "refCents": 8469,
+   "store": "Flipside Gaming",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
+   "refCents": 10354,
    "refLabel": "TCGplayer market price",
-   "savingPct": 13
+   "savingPct": 8
   },
   {
    "kind": "deal",
@@ -33,63 +33,7 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714494_200w.jpg",
-   "refCents": 62317,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 9
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Delamain Cab (Brawl Champ)",
-   "url": "https://cyberpunkcompare.com/card/delamain-cab-brawl-champ",
-   "cents": 4662,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733505_200w.jpg",
-   "refCents": 5067,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 8
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Kerry Eurodyne - The Last Rockerboy (Brawl Champ)",
-   "url": "https://cyberpunkcompare.com/card/kerry-eurodyne-the-last-rockerboy-brawl-champ",
-   "cents": 4773,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733492_200w.jpg",
-   "refCents": 5188,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 8
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Welcome to Night City - Retail Booster Box",
-   "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box",
-   "cents": 9499,
-   "currency": "USD",
-   "store": "Flipside Gaming",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 10284,
-   "refLabel": "TCGplayer market price",
-   "savingPct": 8
-  },
-  {
-   "kind": "deal",
-   "cluster": "cards",
-   "region": "US",
-   "title": "Panam Palmer - Strength Through Family (ISecret)",
-   "url": "https://cyberpunkcompare.com/card/panam-palmer-strength-through-family-isecret",
-   "cents": 42260,
-   "currency": "USD",
-   "store": "PunkOuter Games",
-   "image": "https://tcgplayer-cdn.tcgplayer.com/product/729851_200w.jpg",
-   "refCents": 45935,
+   "refCents": 61997,
    "refLabel": "TCGplayer market price",
    "savingPct": 8
   }
