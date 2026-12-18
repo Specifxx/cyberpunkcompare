@@ -29,6 +29,7 @@ import { Section } from "@/components/Section";
 import { adSearch, cardAds } from "@/lib/card-ads";
 import { rankBy, rankKits, rankProducts } from "@/lib/home-demand";
 import { MascotGuide } from "@/components/MascotGuide";
+import { ReturnCard } from "@/components/ReturnCard";
 
 // The homepage leads with "<game> Card Prices" and the number of stores compared, as Rift Compare's does.
 export function generateMetadata(): Metadata {
@@ -168,6 +169,8 @@ export default function Home() {
 
       {/* Multi-game sites (SITE.lines): one tile per game, straight under the hero. */}
       <GameTiles />
+      {/* Boxes and cases W4 step 2: "Still looking at …?" for a returning visitor, from 2 Jan, bx-only (components/ReturnCard.tsx). */}
+      <ReturnCard />
 
 
       {/* BOXES FIRST (owner, 2026-12-17: "put a lot of focus on boxes and cases and try to make people click those buy links"): the

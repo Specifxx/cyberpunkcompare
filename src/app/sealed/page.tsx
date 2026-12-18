@@ -9,6 +9,7 @@ import { SEALED_ORDER as ORDER, SEALED_PLURAL as PLURAL, sealedHref } from "@/li
 import Link from "@/components/Link";
 import { TileGrid } from "@/components/ProductTile";
 import { SealedSearch } from "@/components/SealedSearch";
+import { ReturnCard } from "@/components/ReturnCard";
 
 export const revalidate = 86400; // data only changes with a release (DECISIONS.md, "Vercel cost")
 export const metadata: Metadata = {
@@ -30,6 +31,7 @@ export default function Sealed() {
           <SealedSearch placeholder={`Search sealed: a set, a code or “booster box”`} />
         </div>
       </header>
+      <ReturnCard />
       {/* On a phone each type is one sideways row (2026-11-23: the page was 23,800 px of two-column tiles); the grid from sm up. */}
       {groups.map((g) => (
         <section key={g.t}>
