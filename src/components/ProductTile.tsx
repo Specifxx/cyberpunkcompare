@@ -2,7 +2,10 @@ import Link from "@/components/Link";
 import type { Product } from "@/lib/site-types";
 import { imageAt } from "@/lib/image";
 import { money, pct } from "@/lib/format";
-import { refCents, setById, summaryOf } from "@/lib/data";
+import { productsInSet, refCents, setById, summaryOf } from "@/lib/data";
+import { caseFor } from "@/lib/case-link";
+import { sealedTier } from "@/lib/sealed-rank";
+import { caseLineOn } from "@/components/CaseLine";
 import { shortName } from "@/lib/names";
 import { StockPill } from "./StockPill";
 import { GridControls } from "./GridControls";
@@ -24,6 +27,12 @@ export function ProductTile({ p, change }: { p: Product; change?: number | null 
   // the price shown, % under TCGplayer's market for the cheapest in-stock US store, the set's release date and name.
   const us = e.best.find((o) => o.market === "US" && o.currency === "USD" && o.inStock && !["ebay", "tcgplayer", "amazon"].includes(o.source));
   const under = ref && us && us.cents < ref ? Math.round((1 - us.cents / ref) * 100) : null;
+  // "Case available" (boxes and cases W7, from 2 Jan; DECISIONS.md): a booster box tile whose set's case is priced or in stock.
+  // bx-only, on the photo's bottom corner. The tile is a link, so the chip is a span that BxTracker turns into a click to the
+  // case page (a link inside a link is not valid HTML).
+  const kase = p.kind === "sealed" && sealedTier(p.sealedType ?? "") === 1 && caseLineOn()
+    ? caseFor(p, productsInSet(p.setId), (id) => (refCents(id) ?? 0) > 0 || summaryOf(id).inStockSources > 0)
+    : null;
   return (
     <Link
       href={`/card/${p.slug}`}
@@ -43,6 +52,11 @@ export function ProductTile({ p, change }: { p: Product; change?: number | null 
           <img src={imageAt(p.image, "400w")!} alt={`${name} ${p.kind === "card" ? "card" : ""}`} loading="lazy" decoding="async" className="h-full w-full object-contain p-1.5 transition-transform group-hover:scale-[1.02]" />
         ) : (
           <div className="flex h-full items-center justify-center p-3 text-center text-xs text-neutral-500">No image yet</div>
+        )}
+        {kase && (
+          <span className="bx-only pc-chip" role="link" tabIndex={0} data-case-chip={`/card/${kase.slug}`} data-ad="case-chip" data-tier="case">
+            Case available
+          </span>
         )}
       </div>
       <div className="card-body flex flex-1 flex-col gap-1 px-1 pb-1 pt-2.5">

@@ -1791,3 +1791,21 @@ table .btn-primary, table .btn-tcg {
 
 /* Boxes and cases programme (lib/bx-boot.ts): the 20% holdout never sees a bx-only block. */
 html:not([data-bx="on"]) .bx-only { display: none !important; }
+
+/* Boxes and cases W7: "Case available" on a box tile's photo (ProductTile.tsx), bottom left, bx-only. */
+.pc-chip {
+  position: absolute;
+  bottom: 0.625rem;
+  left: 0.625rem;
+  z-index: 2;
+  cursor: pointer;
+  border-radius: 9999px;
+  border: 1px solid rgb(var(--line));
+  background: rgb(var(--surface));
+  padding: 0.125rem 0.5rem;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1rem;
+  color: rgb(var(--ink));
+}
+.pc-chip:hover { border-color: rgb(var(--brand)); }
