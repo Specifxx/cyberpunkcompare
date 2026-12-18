@@ -47,6 +47,7 @@ import { otherPrintings } from "@/lib/printings";
 import { cardAsksIndex, priceValidUntil } from "@/lib/indexing";
 import { searchFound } from "@/lib/search-demand";
 import { gtinLabel, gtinLd } from "@/lib/gtin";
+import { RememberSealed } from "@/components/ReturnCard";
 
 export const dynamic = "force-dynamic"; // one CDN copy per URL (next.config.js CDN_PAGES), never ISR
 
@@ -142,6 +143,8 @@ export default function CardPage({ params }: { params: { slug: string } }) {
   const amazon = p.kind === "sealed" && amazonCarries(p) ? amazonCells(p.id, amazonSearchUrls(`${SITE.game} ${name}`)) : null;
   return (
     <article className="flex flex-col gap-8">
+      {/* Boxes and cases W4 step 2: a sealed product is remembered in this browser for the return card (lib/bx-last.ts). */}
+      {p.kind === "sealed" && <RememberSealed slug={p.slug} name={name} href={`/card/${p.slug}`} img={p.image ? imageAt(p.image, "200w") : null} />}
       {/* Product markup only when a real in-stock US offer backs it (2026-11-04,
           DECISIONS.md): Google treats a Product with none of offers, review or
           aggregateRating as an error, so a card with only a reference price
