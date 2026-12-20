@@ -23,7 +23,7 @@ import type { KitStore } from "@/lib/takeover-kit";
 import { casesFirst } from "@/lib/sealed-tier";
 import { SITE } from "@/site.config";
 
-export const SITE_TAKEOVER_ON = (true) && POPUPS_ON; // traffic gate (owner, 19 Dec 2026)
+export const SITE_TAKEOVER_ON = (false) && POPUPS_ON; // traffic gate (owner, 19 Dec 2026); OFF (owner, 2026-12-20: pop-ups hurt the sites; reversible)
 
 type EbayMarket = "US" | "UK" | "AU" | "CA";
 const ebayMarketOf = (m: Market): EbayMarket => (m === "UK" || m === "AU" || m === "CA" ? m : "US");
