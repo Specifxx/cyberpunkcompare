@@ -1824,3 +1824,11 @@ html[data-bxl="1"] .bx-last-slot { display: block; height: 4.5rem; margin-bottom
 .bx-last-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
 .bx-last-go { flex: none; font-size: 0.875rem; font-weight: 600; white-space: nowrap; }
 @media (max-width: 480px) { .bx-last-go { display: none; } }
+
+/* The line under a page's heading is swapped for the visitor's own market once the page runs (components/AnswerLine.tsx). The longest
+   of the lines keeps its place, so nothing below ever moves: it is drawn by CSS, invisible, so no reader finds the line twice. */
+@layer components {
+  .answer-line { display: grid; }
+  .answer-line > span, .answer-line::before { grid-area: 1 / 1; }
+  .answer-line::before { content: attr(data-hold); visibility: hidden; }
+}
