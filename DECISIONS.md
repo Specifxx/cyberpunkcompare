@@ -2679,3 +2679,15 @@ The rule is TCG Prices' and YGO Compare's (#398), `lib/stock-words.ts`: stores t
 - "Is it worth it?" counted a shop whose pre-orders have closed as taking them. A closed pre-order is sold out (`openness`, `lib/buyer-read.ts`).
 - Which price is lowest, the rows' order and the alerts are unchanged. `tests/stock-words.test.ts`,
   `tests/seo-title.test.ts`, `tests/buyer-read.test.ts`.
+
+## 2026-12-22: A single card is not the starter deck it comes in
+
+The matcher reads the words a title shares with a product and only marks down the rest, and since the site went sealed only (18 December) the catalogue it matches against holds no cards, so nothing says "that
+is a card". On Gundam Compare 25 of 186 lowest prices were wrong that way (a US$10 card as the cheapest US$40 starter deck), on Lorcana Compare 10 of 446. Here 3 of 775 listings were something else and no lowest
+price was wrong: one pack on a box's page, and two "Booster Box + Starter Deck Combo" rows. The set is small and new; the rule is here before the listings are.
+
+- **A title that opens with a card's name is that card** (`lib/import/stray.ts`). The import reads the whole TCGplayer catalogue before the cards leave it, so it knows every card's name (`cardNames` from `loadTcgcsv`).
+- **Other things sold under a product's name**: a pack or a spot in a live break, sleeves, a price guide, a deposit, an event ticket, "in store only" and "pick-up only" listings, dented or B-grade copies, a combo.
+- **One pack on the box's page** is refused by its option, and **one deck is not the display** (`displayUnits`, `pricedAsOneUnit`, YGO Compare's rule).
+- It can only refuse, never match. The import's log says how many each store lost.
+- The same file runs on Gundam Compare (#421) and Lorcana Compare: change it in all three. `tests/stray.test.ts`.
