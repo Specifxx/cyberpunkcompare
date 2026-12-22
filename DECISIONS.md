@@ -2647,3 +2647,17 @@ product's long name stood before it, and on 6 of 7 set pages and the home page t
 - **The home page and /sealed** give up "checked by Cyberpunk Compare", then "Cyberpunk TCG", where the sentence would not fit with the store's name
   (`wantedAnswer`). On the home page the price ended 226 characters in; it ends at 182.
 - Titles, headings and descriptions are unchanged (title freeze to 25 Dec). `tests/answer-lines.test.ts`.
+
+## 2026-12-22: The price table agrees with the top of the page
+
+Since 21 December the table ranks stores by item + shipping where the shipping was measured. The big price, the first line and the phone's "Cheapest in" block name the
+lowest ITEM price, because it is the one figure we have for every shop. On 20 of 47 product and country pairs those are two different shops, and the table put "Best price"
+on one while the page above it named the other.
+
+- **Both are marked now** (`bestNote`, `lowestItem` in `lib/price-rows.ts`): "Best price delivered" (or "before shipping" when comparing by item price), and "Lowest item price"
+  on the shop the page names. A shop that wins both ways keeps the plain tag. The header says "cheapest at <store> before shipping". No headline changed on any product.
+- **eBay's 75% floor is read against the stores' lowest item price**, not the tagged store's delivered total, so a dear postage can't make a right eBay price look like
+  another product (it did on Lorcana Compare and Gundam Compare).
+- **The phone's second line** names the cheaper of eBay and TCGplayer. On 2 US products it named eBay over a cheaper TCGplayer price, or nothing.
+- The Details column no longer repeats the total that the price column shows.
+- The same rule runs on YGO Compare (#394), Lorcana Compare and Gundam Compare. `tests/price-rows.test.ts`.
