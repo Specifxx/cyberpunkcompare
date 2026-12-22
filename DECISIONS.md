@@ -2691,3 +2691,12 @@ price was wrong: one pack on a box's page, and two "Booster Box + Starter Deck C
 - **One pack on the box's page** is refused by its option, and **one deck is not the display** (`displayUnits`, `pricedAsOneUnit`, YGO Compare's rule).
 - It can only refuse, never match. The import's log says how many each store lost.
 - The same file runs on Gundam Compare (#421) and Lorcana Compare: change it in all three. `tests/stray.test.ts`.
+
+## 2026-12-23: The home page's link picture shows real boxes
+
+Reddit, Discord, X and WhatsApp show this picture with a link to the home page and with every page that has no picture of its own. It was text only and offered "SINGLES", which the site no longer has since 18 December. It now shows the Retail and Beta boxes, two starter decks and a pack on a white shelf (owner, 2026-12-18: a real product photo, never a text cover), under the site's own black bar, yellow name and hazard stripe.
+
+- One fixed file, not drawn on request (owner, 2026-10-14). `docs/share-image/` in the tcgcompare repo draws it for all seven sites on this engine; its README says how to draw it again when these boxes are no longer the newest. The old source in this repo's `docs/share-image/` is removed.
+- The products' own photos only: no CD PROJEKT or WeirdCo art as decoration (CLAUDE.md, "The name").
+- No price on it. The store count is rounded down: 165 stores have a product in stock today and it says "over 150".
+- `tests/home-picture.test.ts`: both files are the same picture, at the declared size, under the 600 KB WhatsApp shows.
