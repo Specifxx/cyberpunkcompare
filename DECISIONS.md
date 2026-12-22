@@ -2631,3 +2631,19 @@ answer closes nobody. Three of our shops are on them today (Twin Moons, Common G
 products, the cheapest on none of them yet. cosmicbham.com is Cosmic Games' second address (it opens cosmicgames.com), so `OTHER_ADDRESS`
 closes both. The other card sites got the same rule today. Undo: the `sellOutClosedShops` line in `scripts/import-all.ts`.
 `tests/closed-shops.test.ts`.
+
+## 2026-12-22: The first line fits in what an assistant keeps, and agrees with the price table
+
+ChatGPT's own index keeps about 200 characters of a page, counted from the heading. On 16 of 17 product pages the day came later than that, because the price row and the
+product's long name stood before it, and on 6 of 7 set pages and the home page the price did. None is left.
+
+- **Product pages** (`productAnswer`, `lib/answer-lines.ts`): the day, the price and the store come first and the name after them. "Checked by Cyberpunk
+  Compare on 22 December 2026: $94.99 at Flipside Gaming is the cheapest in-stock price in US stores for Welcome to Night City - Retail Booster Box. …" In the HTML the
+  line follows the heading; on the page it keeps its place under the price row (`order`). The same words for every reader.
+- **TCGplayer is a marketplace in it, never a store.** The old line could name it as the seller. A store's price answers, with TCGplayer's beside it where
+  that is lower (8 products); where no US store has the product (6) TCGplayer's price answers and the line says so.
+- **Set and pre-order pages** leave the set's name to the heading where saying it twice would push the first price out. With no US store in stock, an
+  American reads TCGplayer's market price first, because it is a US price.
+- **The home page and /sealed** give up "checked by Cyberpunk Compare", then "Cyberpunk TCG", where the sentence would not fit with the store's name
+  (`wantedAnswer`). On the home page the price ended 226 characters in; it ends at 182.
+- Titles, headings and descriptions are unchanged (title freeze to 25 Dec). `tests/answer-lines.test.ts`.
