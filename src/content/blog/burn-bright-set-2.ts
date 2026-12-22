@@ -1,6 +1,6 @@
 import type { Post } from "./types";
 
-// Facts: Set 2's name, spring 2027 timing, the Edgerunners anime tie-in with CD PROJEKT RED and Studio TRIGGER, new mechanics,
+// Facts: release 2 April 2027 and prerelease 26 March from WeirdCo's Bluesky post of 30 Oct 2026. Set 2's name, the Edgerunners anime tie-in with CD PROJEKT RED and Studio TRIGGER, new mechanics,
 // a new chase rarity and English/French at launch (Chinese later) from ICv2 (20 Oct 2026, "WeirdCo announces second Cyberpunk
 // TCG set"). The six revealed cards and TCGplayer's listed date (30 June 2027) from this site's TCGplayer catalogue on
 // 17 December 2026. No MSRP, pack count or box contents: WeirdCo has not published them, so none are claimed.
@@ -9,15 +9,16 @@ export const post: Post = {
   title: "Cyberpunk TCG Set 2, Edgerunners: Burn Bright: release, cards and what to buy now",
   description: "Edgerunners: Burn Bright is Cyberpunk TCG's second set, due spring 2027. What WeirdCo has confirmed, the six cards already listed, and whether to buy Set 1 now or wait.",
   date: "2026-12-17",
+  updated: "2026-12-22",
   keywords: ["cyberpunk tcg set 2", "edgerunners burn bright", "cyberpunk tcg edgerunners", "cyberpunk tcg burn bright release date", "cyberpunk tcg next set", "edgerunners burn bright pre-order"],
   image: { src: "/blog/cyberpunk-tcg-edgerunners-burn-bright-set-2.jpg", alt: "Cyberpunk TCG Set 2 Edgerunners: Burn Bright, due spring 2027, with Set 1 prices today" },
   html: `
-<p>Cyberpunk TCG's second set is <b>Edgerunners: Burn Bright</b>, built around the <i>Cyberpunk: Edgerunners</i> anime. WeirdCo announced it in October 2026 for <b>spring 2027</b>. Here is everything that is confirmed, what is not, and what it means if you are buying Welcome to Night City now.</p>
+<p>Cyberpunk TCG's second set is <b>Edgerunners: Burn Bright</b>, built around the <i>Cyberpunk: Edgerunners</i> anime. WeirdCo announced it in October 2026 and it releases on <b>2 April 2027</b>. Here is everything that is confirmed, what is not, and what it means if you are buying Welcome to Night City now.</p>
 
 <h2>What is confirmed</h2>
 <ul>
 <li><b>Name:</b> Edgerunners: Burn Bright, the second set after Welcome to Night City.</li>
-<li><b>When:</b> spring 2027, says WeirdCo. TCGplayer's catalogue lists the set with a date of 30 June 2027; treat that as a listing date, not an announcement.</li>
+<li><b>When:</b> 2 April 2027, with prerelease events from 26 March. WeirdCo gave both dates in <a href="https://bsky.app/profile/cyberpunktcg.bsky.social/post/3mz4bp375cs25" rel="nofollow">its 30 October post</a>. TCGplayer's catalogue still lists 30 June 2027, which is a placeholder.</li>
 <li><b>Theme:</b> characters, weapons, cyberware and scenes from the anime, made with CD PROJEKT RED and Studio TRIGGER.</li>
 <li><b>New in the set:</b> new mechanics and a new chase rarity (not yet named or described).</li>
 <li><b>Languages:</b> English and French at launch, Chinese after.</li>
@@ -40,7 +41,7 @@ export const post: Post = {
 <p>The full list grows on the <a href="/sets/edgerunners-burn-bright">Edgerunners: Burn Bright set page</a> as cards are revealed.</p>
 
 <h2>What is not known yet</h2>
-<p>No MSRP, no packs per box, no product list (boxes, starter decks, kits) and no pull rates have been published. We will not guess them. When stores open pre-orders, they appear on our <a href="/preorders">pre-orders page</a> with every store compared.</p>
+<p>WeirdCo has not published an MSRP, packs per box, a full product list or pull rates, and we will not guess them. When stores open pre-orders, they appear on our <a href="/preorders">pre-orders page</a> with every store compared.</p>
 
 <h2>Buy Set 1 now or wait?</h2>
 <p>A new set does not replace the old one: Welcome to Night City cards stay in the game, and the starter decks remain the way most players begin. Today's prices:</p>
@@ -53,7 +54,7 @@ export const post: Post = {
 `,
   faq: [
     { q: "What is Cyberpunk TCG Set 2?", a: "Edgerunners: Burn Bright, based on the Cyberpunk: Edgerunners anime, announced by WeirdCo in October 2026." },
-    { q: "When does Edgerunners: Burn Bright release?", a: "WeirdCo says spring 2027. TCGplayer currently lists the set with a 30 June 2027 date." },
+    { q: "When does Edgerunners: Burn Bright release?", a: "2 April 2027, with prerelease events from 26 March 2027. TCGplayer still lists a 30 June 2027 placeholder." },
     { q: "How much will an Edgerunners: Burn Bright booster box cost?", a: "No MSRP has been announced yet. Pre-order prices will show on this site's pre-orders page once stores list them." },
   ],
 };
