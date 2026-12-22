@@ -38,7 +38,7 @@ export const post: Post = {
 <tr><td>126</td><td>Lucyna Kushinada - Arasaka Prodigy</td><td>Common</td></tr>
 </tbody>
 </table>
-<p>The full list grows on the <a href="/sets/edgerunners-burn-bright">Edgerunners: Burn Bright set page</a> as cards are revealed.</p>
+<p>When its boxes and packs go on sale, the set gets its own page on our <a href="/sets">sets list</a>.</p>
 
 <h2>What is not known yet</h2>
 <p>WeirdCo has not published an MSRP, packs per box, a full product list or pull rates, and we will not guess them. When stores open pre-orders, they appear on our <a href="/preorders">pre-orders page</a> with every store compared.</p>
