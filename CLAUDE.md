@@ -74,6 +74,11 @@ region split, 2026-11-10: US 0.4, UK, Australia and Canada 0.2 each, about 480 o
 cap without the owner. `/api/ebay/account-deletion` must stay deployed while
 the keyset exists.
 
+**An eBay title is read whole (2026-12-23, `src/lib/import/ebay-title.ts`):** no part of the product, no opened, damaged or second copy,
+no other year, edition, product or set, read from the catalogue's own names; how sellers write is `SITE.ebay.titles`. The price is held to
+what five or more shops ask (`ebayBand`). Rules may only refuse. After changing one run `npx tsx scripts/ebay-title-audit.ts --pairs` and
+read what it prints by eye; every new title format gets a real title in `tests/ebay-title.test.ts`. Never go back to counting words.
+
 ## Amazon's price on sealed pages (owner, 2026-11-05)
 
 `scripts/amazon-asins.ts` (daily refresh) finds each sealed product's ASIN on each market's own Amazon, kept only when

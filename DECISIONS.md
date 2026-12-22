@@ -2709,3 +2709,27 @@ The import read only DexCompare's and MTG Compare's own lists of shops nobody ca
   (`lib/import/closed-shops.ts`) now reads that list as well. It is sold out here from the next import, and Cosmic Games now stands on the list under both its addresses. No lowest price changes today.
 - Same rules as before: only the shop's own words count, an entry over 72 hours old is forgotten, a list that cannot be read closes nobody. A shop that posts sealed product all the same is not on it for us (`posts`).
 - `tests/closed-shops.test.ts`. Undo: the last `try` block in `loadClosedShops`.
+
+## 2026-12-23: An eBay title is read whole
+
+The eBay row opens every price table, so its listing has to be this sealed product, whole and undamaged. TCG Prices wrote these
+rules on 22 December; here they are read against this site's own catalogue. Every saved row was read by eye.
+
+- **3 of 37 saved rows go:** a Beta booster box "With 34 Packs" (it holds 36), and a pack and a starter deck in Canada at CA$106 and
+  CA$140 beside shops at CA$8 and CA$40.
+- **What is refused** (`lib/import/ebay-title.ts`, the same file on the four single-game card sites): a part of the product, an opened, damaged or
+  demo copy, a warning to read on, several copies, another year, volume, edition or finish, and a title that names another product or
+  another set of the catalogue better than this one. A title that never names the game has to be the product's name and nothing else.
+  The rules can only refuse. Counting how many of a name's words a title says is gone where the catalogue's names are loaded: it let
+  other products through and turned right listings away.
+- `SITE.ebay.titles`: the game's own name as sellers write it, and "Welcome to Night City", which stands beside a deck's name without
+  meaning the booster box of that set.
+- **The price is held to the shops** (`ebayBand`, `lib/import/sanity.ts`): where five or more shops have the product in stock, an eBay
+  price under three quarters of the cheapest of them and of TCGplayer's market, or over 1.75 times their median and 1.5 times
+  TCGplayer's market (and US$8 of postage), is passed over for the next listing. Two of today's good titles are outside it, the two in Canada above.
+- **Same number of eBay calls.** One call now reads the 50 cheapest listings instead of 25, and skips those eBay itself files as used,
+  opened or graded.
+- A saved row that fails leaves at the next import without a call, and the row is then the tagged eBay search again.
+- After changing a rule run `npx tsx scripts/ebay-title-audit.ts --pairs` and read what it prints by eye.
+- `tests/ebay-title.test.ts` (real titles), `tests/sanity.test.ts`. Undo: `listingMatches` without the `refusedTitle` line and without the
+  line under it, `searchLowest` without its band.

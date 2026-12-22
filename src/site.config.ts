@@ -66,6 +66,9 @@ export const SITE: SiteConfig = {
     // Canada daily, and the US's 240 slots cover its 120 with room: about 480 of the 600.
     marketShares: { US: 0.4, UK: 0.2, AU: 0.2, CA: 0.2 },
     runHourUtc: 0,
+    // How sellers write (lib/import/ebay-title.ts): the game with the video game's year, and its first set beside its starter decks
+    // and event kits.
+    titles: { also: ["cyberpunk", "cyberpunk 2077"], series: ["Welcome to Night City"] },
   },
 
   // TCGplayer numbers a card "012" in the Retail print and "B012" in the Beta
