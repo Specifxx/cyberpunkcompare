@@ -2700,3 +2700,12 @@ Reddit, Discord, X and WhatsApp show this picture with a link to the home page a
 - The products' own photos only: no CD PROJEKT or WeirdCo art as decoration (CLAUDE.md, "The name").
 - No price on it. The store count is rounded down: 165 stores have a product in stock today and it says "over 150".
 - `tests/home-picture.test.ts`: both files are the same picture, at the declared size, under the 600 KB WhatsApp shows.
+
+## 2026-12-22: The daily list of closed shops is read too
+
+The import read only DexCompare's and MTG Compare's own lists of shops nobody can order from, so a shop neither of them reads was still believed here: Bulwark Games says it posts no sealed product, and its three boxes were in stock here.
+
+- RiftCompare's daily job opens the home page and the shipping policy of every shop on every card site and publishes the ones that say it (`TCGEmpire` `scripts/closed-shops.ts`, branch `closed-shops`). `loadClosedShops`
+  (`lib/import/closed-shops.ts`) now reads that list as well. It is sold out here from the next import, and Cosmic Games now stands on the list under both its addresses. No lowest price changes today.
+- Same rules as before: only the shop's own words count, an entry over 72 hours old is forgotten, a list that cannot be read closes nobody. A shop that posts sealed product all the same is not on it for us (`posts`).
+- `tests/closed-shops.test.ts`. Undo: the last `try` block in `loadClosedShops`.
