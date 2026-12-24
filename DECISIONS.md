@@ -2818,3 +2818,19 @@ The bar on the home page leads to /boxing-day from 24 to 31 December and to /jan
 - **Nothing that is not out yet.** A page that says every price is in stock listed pre-orders too.
 
 `tests/sale-rows.test.ts`, `tests/visitor-market.test.ts`.
+
+## 2026-12-24: Pages that went live empty: a folder shared by the processes of one build
+
+On 24 December four pages of Gundam Compare were live without a product, although the stores had deals. This site shares the code, and could have
+had the same on any day. Its Hot 100 page had no chart (second point).
+
+- **What happened.** A release is built from the import it comes with, but every process of the build still downloaded the published prices
+  again, all into one folder of `/tmp` (`lib/live-data.ts`). One replaced that folder while another was reading it; the other kept an empty
+  catalogue and drew its share of the pages with it, for a day. Seen again on purpose: with four processes at once, 2 of 160 came up empty.
+- **Now.** A build whose own prices are the published ones downloads nothing (`servedAt`), and a manifest that GitHub still holds from
+  yesterday no longer replaces the prices of a newer build. A process that does download gets a folder of its own and clears up only that.
+- **The Hot 100 had no chart and a product's price history no TCGplayer line** on every process that had downloaded prices, since 18
+  December: `data/history` is not part of a snapshot. What a snapshot does not carry is now read from the build (`read`, `lib/data.ts`).
+- The publish step takes "built with" for a yes: when the release is live before the purge, no page of it is stale.
+
+`tests/live-data-folder.test.ts`. Gundam Compare and Lorcana Compare got the same change.
