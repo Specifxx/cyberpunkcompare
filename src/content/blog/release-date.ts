@@ -2,15 +2,16 @@ import type { Post } from "./types";
 
 // Facts: WeirdCo's release schedule (19 June 2026 dev-blog update), the
 // Kickstarter campaign page totals, GAMA Expo 2026 MSRPs, TCGplayer seller blog
-// (31 Aug 2026), Cardmarket's announcement. Checked 2026-11-01.
+// (31 Aug 2026), Cardmarket's announcement. Checked 2026-11-01; set 2 dates 2026-12-24 (sources in burn-bright-set-2.ts).
 export const post: Post = {
   slug: "cyberpunk-tcg-release-date-where-to-buy",
   title: "Cyberpunk TCG release date, products and where to buy",
   description: "When Cyberpunk TCG's Welcome to Night City releases, what's in each product and its MSRP, and where to buy booster boxes and starter decks for the best price.",
   date: "2026-11-01",
+  updated: "2026-12-24",
   keywords: ["cyberpunk tcg release date", "where to buy cyberpunk tcg", "cyberpunk tcg starter deck", "welcome to night city release date", "cyberpunk tcg msrp"],
   html: `
-<p>Cyberpunk TCG is the trading card game set in CD PROJEKT RED's Night City, made by WeirdCo under licence. Its Kickstarter raised over US$28 million from more than 50,000 backers, the most for any tabletop game. The first set, <b>Welcome to Night City</b>, reaches stores this month.</p>
+<p>Cyberpunk TCG is the trading card game set in CD PROJEKT RED's Night City, made by WeirdCo under licence. Its Kickstarter raised over US$28 million from more than 50,000 backers, the most for any tabletop game. The first set, <b>Welcome to Night City</b>, reached stores on 6 November 2026.</p>
 
 <h2>Release timeline</h2>
 <ul>
@@ -18,7 +19,7 @@ export const post: Post = {
 <li><b>Weekend of 30 October 2026:</b> pre-release events.</li>
 <li><b>6 November 2026:</b> retail release.</li>
 </ul>
-<p>The second set will bring in Cyberpunk: Edgerunners; no name or date has been announced.</p>
+<p>The second set is <a href="/blog/cyberpunk-tcg-edgerunners-burn-bright-set-2">Edgerunners: Burn Bright</a>. It releases on 2 April 2027, with prerelease events from 26 March.</p>
 
 <h2>Products and MSRP</h2>
 <ul>
