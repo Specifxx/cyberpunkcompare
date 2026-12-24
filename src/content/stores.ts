@@ -233,6 +233,7 @@ export const STORES: StoreConfig[] = [
   { key: "dracaugames", name: "DracauGames", base: "https://dracaugames.com", market: "EU", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "elturnoextra", name: "El Turno Extra", base: "https://elturnoextra.es", market: "EU", collections: ["cyberpunk-tcg", "presentaciones-cyberpunk"], kind: "both" },
   { key: "nextgentcg", name: "NextGen TCG", base: "https://nextgen-tcg.de", market: "EU", collections: ["cyberpunk-tcg"], kind: "sealed" },
+  { key: "cardsbybeard", name: "CardsByBeard", base: "https://cardsbybeard.eu", market: "EU", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "bulwarkgames", name: "Bulwark Games | Hobby & Gaming Store | Wirral", base: "https://bulwarkgames.co.uk", market: "UK", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "etoysworld", name: "E Toys World", base: "https://etoysworld.co.uk", market: "UK", collections: ["cyberpunk"], kind: "sealed" },
   { key: "geekaboo", name: "Geek-Aboo", base: "https://geek-aboo.com", market: "UK", collections: ["cyberpunk"], kind: "both" },
@@ -276,4 +277,5 @@ export const STORES: StoreConfig[] = [
   { key: "vgmx", name: "VGMX", base: "https://vgmx.com", market: "US", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "waywardcitygames", name: "Wayward City Games", base: "https://waywardcitygames.net", market: "US", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "zenithtcg", name: "Zenith TCG", base: "https://zenithtcg.com", market: "US", collections: ["cyberpunk"], kind: "sealed" },
+  { key: "cardlandmarket", name: "Cardland Market", base: "https://cardlandmarket.com", market: "US", collections: ["cyberpunk"], kind: "sealed" },
 ];
