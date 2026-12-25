@@ -1,12 +1,27 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-24T06:10:57.187Z",
+ "generatedAt": "2026-12-25T06:06:20.913Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
    "preorders": "https://cyberpunkcompare.com/preorders"
   }
  },
- "items": []
+ "items": [
+  {
+   "kind": "deal",
+   "cluster": "cards",
+   "region": "US",
+   "title": "Welcome to Night City - Retail Booster Box",
+   "url": "https://cyberpunkcompare.com/card/welcome-to-night-city-retail-booster-box",
+   "cents": 9600,
+   "currency": "USD",
+   "store": "Topspot Cards",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
+   "refCents": 10394,
+   "refLabel": "TCGplayer market price",
+   "savingPct": 8
+  }
+ ]
 }
