@@ -1,0 +1,10 @@
+{
+  "game": "Cyberpunk TCG",
+  "poster": [714495,714498,714499],
+  "lights": ["20 170 190","250 220 60","190 50 220"],
+  "items": [
+    {"id":714495,"name":"Welcome to Night City Booster Box","slug":"welcome-to-night-city-retail-booster-box","r":{"US":[96,"Topspot Cards",96],"CA":[149.95,"Game Time Collectibles",149.95],"UK":[99.95,"JET Cards",84.95],"EU":[109.9,"Cardverse",100],"AU":[199,"Good Games",200]}},
+    {"id":714499,"name":"Starter Deck: The Heist","slug":"starter-deck-the-heist-retail","r":{"US":[22,"Creatorpult Games",20],"CA":[24.99,"Card Dynasty",32.99],"UK":[24.95,"The Card Vault",19.95],"EU":[22.99,"Gamers Academy",22.99],"AU":[39,"Fluke & Box",39]}},
+    {"id":714498,"name":"Starter Deck: Embracing Power","slug":"starter-deck-embracing-power-retail","r":{"US":[20,"Topspot Cards",17.35],"CA":[24.99,"Card Dynasty",32.99],"UK":[19.99,"Pendulum Gaming",19.95],"EU":[19.9,"Fire & Dice",22.99],"AU":[35.95,"Just Card Stuff",35]}}
+  ]
+}
