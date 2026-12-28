@@ -28,7 +28,10 @@ import { GameTiles } from "@/components/GameTiles";
 import { InlineAds } from "@/components/InlineAds";
 import { Hero, WaysIn, type Way } from "@/components/home/Hero";
 import { HeroHand } from "@/components/home/HeroHand";
-import { heroHand } from "@/lib/hero-hand";
+import { heroHand, heroRain } from "@/lib/hero-hand";
+import { HERO_CARDS } from "@/content/hero-cards";
+import { BrowseAds, HeroAd } from "@/components/HomeAds";
+import { homeAdsForPage } from "@/lib/home-ad-tiles";
 import { Section } from "@/components/Section";
 import { adSearch, cardAds } from "@/lib/card-ads";
 import { rankBy, rankKits, rankProducts } from "@/lib/home-demand";
@@ -92,6 +95,8 @@ export default function Home() {
   const sealedLinks = sealedHubs();
   // The sealed shelf: one tabbed, swipeable row (components/SealedHero.tsx) on every site.
   const hero = sealedHero();
+  const inHand = heroHand([...hero.featured, ...hero.packs]);
+  const ads = homeAdsForPage();
   const storeCount = SITE.stores.length;
   const heading = SITE.sealedOnly ? "Booster Box Prices" : "Card Prices";
   const lead = `Buy ${SITE.gameShort} ${SITE.sealedOnly ? `booster boxes, decks${SITE.kits ? ` and ${SITE.kits.label}` : ""}` : "cards"} at the best price`;
@@ -118,7 +123,7 @@ export default function Home() {
       {/* The hero: one full screen (owner, 2026-12-25; DECISIONS.md, "The full-screen hero"): the words, the search and the region on a lit
           stage, today's most-opened products in a hand under them, the ways in at its foot. The h1, the words and the links are the ones
           it always carried; the phone keeps the headline, the bold line and the products (its header has the search and the region). */}
-      <Hero hand={<HeroHand items={heroHand([...hero.featured, ...hero.packs])} />} ways={<WaysIn links={waysIn()} label={`Popular ${SITE.gameShort} pages`} />}>
+      <Hero art={heroRain(HERO_CARDS, [...hero.featured, ...hero.packs])} ad={<HeroAd data={ads} />} hand={<HeroHand items={inHand} />} ways={<WaysIn links={waysIn()} label={`Popular ${SITE.gameShort} pages`} />}>
         <div className="hidden sm:contents"><CreatorsBubble /></div>
         <ChristmasGifts />
         <p className="home-more hero-pill">{SITE.gameShort} price comparison</p>
@@ -160,6 +165,10 @@ export default function Home() {
           {SITE.sealedOnly ? <Link href="/sealed" className="link font-semibold">All {m?.counts.sealed ?? ""} sealed products →</Link> : <Link href="/cards" className="link font-semibold">All {m?.counts.cards.toLocaleString() ?? ""} cards in the database →</Link>}
         </p>
       </Hero>
+
+      {/* Two wide browse ads right under the hero (owner, 2026-12-28: "the ad positions to the very, very top"); nothing while the traffic
+          gate keeps the ads off. */}
+      <BrowseAds data={ads} />
 
       {/* Multi-game sites (SITE.lines): one tile per game, straight under the hero. */}
       <GameTiles />
