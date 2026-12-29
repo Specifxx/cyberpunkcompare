@@ -40,6 +40,8 @@ export const post: Post = {
 </table>
 <p>When its boxes and packs go on sale, the set gets its own page on our <a href="/sets">sets list</a>.</p>
 
+<p>The big tournaments before then are in <a href="/blog/cyberpunk-tcg-2027-events-and-set-2-dates">Cyberpunk TCG in 2027: event dates</a>.</p>
+
 <h2>What is not known yet</h2>
 <p>WeirdCo has not published an MSRP, packs per box, a full product list or pull rates, and we will not guess them. When stores open pre-orders, they appear on our <a href="/preorders">pre-orders page</a> with every store compared.</p>
 

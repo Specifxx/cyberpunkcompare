@@ -3,6 +3,7 @@
 // from the catalogue. EVERY post needs photos (owner, 2026-12-18: "all the guides we output have an image thumbnail of an actual
 // product or card"); tests/blog-photos.test.ts fails a post without. The first photo is also the post's link preview (og:image).
 export const BLOG_PHOTOS: Record<string, number[]> = {
+  "cyberpunk-tcg-2027-events-and-set-2-dates": [714495, 714499, 727957],
   "cyberpunk-tcg-beta-prices-before-retail-release": [714346, 714330, 714331],
   "cyberpunk-tcg-beta-vs-retail-booster-box": [714494, 714495],
   "cyberpunk-tcg-black-friday-2026": [714494, 714497, 714498],
