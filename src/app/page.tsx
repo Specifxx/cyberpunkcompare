@@ -176,9 +176,6 @@ export default function Home() {
           gate keeps the ads off. */}
       <BrowseAds data={ads} />
 
-      {/* What the site does, shown while the page scrolls (owner, 2026-12-29). */}
-      <HomeStory className="mt-10 sm:mt-16" />
-
       {/* Multi-game sites (SITE.lines): one tile per game, straight under the hero. */}
       <GameTiles />
       {/* Boxes and cases W4 step 2: "Still looking at …?" for a returning visitor, from 2 Jan, bx-only (components/ReturnCard.tsx). */}
@@ -254,6 +251,10 @@ export default function Home() {
       {/* The one ad block, mid-page (owner, 2026-11-25: "Why are the display ads at the very bottom of the site?"): after the
           prices, kits and deals, before the questions; never under the hero or above a price. */}
       <InlineAds page="home" />
+
+      {/* What the site does, shown while the page scrolls: after the ads, the prices and the guides, which stay the page's
+          main focus (owner, 2026-12-29). */}
+      <HomeStory className="mt-10 sm:mt-16" />
 
       <section className="sd max-w-3xl">
         <h2 className="sec-h mb-3 font-display text-2xl font-bold tracking-tight">Frequently asked questions</h2>
