@@ -1,3 +1,5 @@
+import { heroTries, HomeStory } from "@/components/home/HomeStory";
+import { SearchTries } from "@/components/home/SearchTries";
 import { HomePeek } from "@/components/plans/HomePeek";
 import { CompareTag } from "@/components/home/CompareTag";
 import Link from "@/components/Link";
@@ -144,7 +146,10 @@ export default function Home() {
             className="home-more hero-sub hero-line"
           />
         )}
-        <div className="hero-search relative z-30 hidden sm:block"><SearchBox big /></div>
+        <div className="hero-search relative z-30">
+          <SearchBox big />
+          <SearchTries words={heroTries()} />
+        </div>
         <div className="hero-markets hidden sm:block">
           <MarketChooser className="justify-center" bare />
         </div>
@@ -170,6 +175,9 @@ export default function Home() {
       {/* Two wide browse ads right under the hero (owner, 2026-12-28: "the ad positions to the very, very top"); nothing while the traffic
           gate keeps the ads off. */}
       <BrowseAds data={ads} />
+
+      {/* What the site does, shown while the page scrolls (owner, 2026-12-29). */}
+      <HomeStory className="mt-10 sm:mt-16" />
 
       {/* Multi-game sites (SITE.lines): one tile per game, straight under the hero. */}
       <GameTiles />
