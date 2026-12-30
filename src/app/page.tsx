@@ -1,3 +1,4 @@
+import { DayBar } from "@/components/plans/DayBar";
 import { heroTries, HomeStory } from "@/components/home/HomeStory";
 import { SearchTries } from "@/components/home/SearchTries";
 import { HomePeek } from "@/components/plans/HomePeek";
@@ -181,6 +182,8 @@ export default function Home() {
       {/* Boxes and cases W4 step 2: "Still looking at …?" for a returning visitor, from 2 Jan, bx-only (components/ReturnCard.tsx). */}
       <ReturnCard />
 
+      {/* A free day of Premium for coming back (owner, 2026-12-30; components/plans/DayBar.tsx): one slim row, as tall in every state. */}
+      <DayBar place="home" className="pl-daily-home" />
       {/* BOXES FIRST (owner, 2026-12-17: "put a lot of focus on boxes and cases and try to make people click those buy links"): the
           sealed shelf (booster boxes newest first, then each set on pre-order) now leads, straight under the hero, ahead of the most
           popular cards. ~91% of TCGplayer commission came from sealed pages. */}
