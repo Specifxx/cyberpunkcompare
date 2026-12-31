@@ -5,7 +5,7 @@ import { money, pct } from "@/lib/format";
 import { productsInSet, refCents, setById, summaryOf } from "@/lib/data";
 import { caseFor } from "@/lib/case-link";
 import { sealedTier } from "@/lib/sealed-rank";
-import { caseLineOn } from "@/components/CaseLine";
+import { caseChipOn } from "@/lib/case-chip";
 import { shapeOf } from "@/components/list/TypeArt";
 import { shortName } from "@/lib/names";
 import { StockPill } from "./StockPill";
@@ -31,7 +31,7 @@ export function ProductTile({ p, change }: { p: Product; change?: number | null 
   // "Case available" (boxes and cases W7, from 2 Jan; DECISIONS.md): a booster box tile whose set's case is priced or in stock.
   // bx-only, on the photo's bottom corner. The tile is a link, so the chip is a span that BxTracker turns into a click to the
   // case page (a link inside a link is not valid HTML).
-  const kase = p.kind === "sealed" && sealedTier(p.sealedType ?? "") === 1 && caseLineOn()
+  const kase = p.kind === "sealed" && sealedTier(p.sealedType ?? "") === 1 && caseChipOn()
     ? caseFor(p, productsInSet(p.setId), (id) => (refCents(id) ?? 0) > 0 || summaryOf(id).inStockSources > 0)
     : null;
   return (
