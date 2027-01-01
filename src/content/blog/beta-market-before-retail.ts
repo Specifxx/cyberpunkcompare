@@ -35,7 +35,7 @@ export const post: Post = {
 <h2>Retail is already priced, and it is priced like a different game</h2>
 <p>Retail product has been on pre-order for weeks, so TCGplayer already shows a market price for most of the Retail set. Side by side on 4 November:</p>
 <ul>
-<li><b>Booster box:</b> Beta {{price:714346}} against Retail {{price:714495}}. The Beta box is two and a half times the Retail box for the same 36 packs.</li>
+<li><b>Booster box:</b> Beta {{price:714346}} against Retail {{price:714495}}. The Beta box has 36 packs and the Retail box 24.</li>
 <li><b>Johnny Silverhand - Rocking Renegade:</b> the Beta Iconic Secret at {{price:714330}} against the Retail Secret ({{card:715055}}) at {{price:715055}}.</li>
 <li><b>Adam Smasher - Ender of Legends:</b> Beta Iconic Legend at {{price:714303}} against the Retail Epic ({{card:715007}}) at {{price:715007}}.</li>
 <li>The Retail starter decks, The Heist and Embracing Power, are a third to a half of their Beta prices.</li>
@@ -67,7 +67,7 @@ export const post: Post = {
 <p><i>Data: TCGplayer market prices in Cyberpunk Compare's public export of 4 November 2026. A description of how prices have behaved and how comparable launches went, not investment advice.</i></p>
 `,
   faq: [
-    { q: "How much is a Cyberpunk TCG Beta booster box worth?", a: "US$342 at TCGplayer market on 4 November 2026, against US$137 for a Retail booster box of the same 36 packs on pre-order. The live price is on the box's page." },
+    { q: "How much is a Cyberpunk TCG Beta booster box worth?", a: "US$342 at TCGplayer market on 4 November 2026, against US$137 for a Retail booster box of 24 packs on pre-order. The live price is on the box's page." },
     { q: "What is the most expensive Cyberpunk TCG card?", a: "Johnny Silverhand - Rocking Renegade (Iconic Secret) from the Beta printing, at US$1,169 on 4 November 2026, followed by the other three Beta Iconic Secrets: Sasha Yakovleva, Panam Palmer and Judy Alvarez." },
     { q: "Will Beta prices fall when the Retail set releases?", a: "On the evidence of other games with a limited first print, the first-run chase cards keep their premium because the open print does not reprint them, while first-run ordinary cards fall toward the open print's price. Sealed first-run boxes have held better than the singles inside them." },
     { q: "When did Cyberpunk TCG Retail release?", a: "Welcome to Night City - Retail released on 6 November 2026. What stores charged that week is in our Retail booster box launch price post." },

@@ -3365,3 +3365,20 @@ March 2027 please?" He set the month; the figures and the day are ours, and the 
   for a member.
 - `premium_press` in Vercel counts a press on any Premium link, with where it was. Google's count misses visitors who refuse its cookies.
 - Read two weeks after it goes live: presses, visits to /premium, checkouts. No presses on the line, and it goes. `tests/premium-item-line.test.ts`.
+
+## 2027-01-01: A buy click says whether it was for a case or a box
+
+- `buy_tier` said "other" for every click on this site: it read the kind from the link's `p`, which is a product number here. So nobody could tell
+  whether the owner's push for cases (31 December) works, and the boxes and cases holdout never saw a case click.
+- `lib/buy-tier.ts` reads it from words: an ad's own, else the product its row links to, else the page's. An ad never counts as the page it sits
+  on. When nothing names a product, nothing is claimed.
+- Case and box numbers on this site start with the release after this. Never compare them with the days before. `tests/buy-tier.test.ts`.
+
+## 2027-01-01: The Beta vs Retail guide answers the search it is shown for
+
+- It is this site's biggest Google page (2,230 views in 90 days to 29 December, place 7.6) and 33 people pressed it. It was written before the Retail
+  release and still said "on shelves from 6 November", with no price on it.
+- Now: the answer in the first line and the title (36 packs or 24), both MSRPs, and a table with today's price, price per pack and stores in stock. Same
+  address. New post tokens `{{perpack:ID:PACKS}}` and `{{from:ID}}` (`lib/post-render.ts`); the second never names a store.
+- The Beta market post called the Retail box 36 packs, twice. It is 24.
+- Read 29 January: presses per view (was 1.5%) and clicks on to the two product pages. `tests/beta-vs-retail.test.ts`.
