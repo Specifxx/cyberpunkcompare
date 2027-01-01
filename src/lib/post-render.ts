@@ -1,6 +1,8 @@
 // Live data inside blog posts, so "updated daily" is true without anyone
 // editing them. Tokens in a post's html:
 //   {{price:ID}}             TCGplayer market price of product ID
+//   {{perpack:ID:PACKS}}     that price divided by the packs in the box
+//   {{from:ID}}              "From $X at N US stores": in-stock stores only, never eBay, Amazon or TCGplayer, and no store is named
 //   {{toplist:SETID:N}}      table of the N most valuable cards in a set
 //   {{topall:N}}             the N most valuable cards in the game
 //   {{rarity:NAME:N}}        the N most valuable cards of one rarity
@@ -38,6 +40,15 @@ function wrapTables(html: string): string {
 function fill(html: string): string {
   return html
     .replace(/\{\{price:(\d+)\}\}/g, (_, id) => money(refCents(Number(id))))
+    .replace(/\{\{perpack:(\d+):(\d+)\}\}/g, (_, id, packs) => {
+      const cents = refCents(Number(id));
+      return cents && Number(packs) ? money(Math.round(cents / Number(packs))) : "—";
+    })
+    .replace(/\{\{from:(\d+)\}\}/g, (_, id) => {
+      const rows = priceOf(Number(id)).offers.filter((o) => o.market === "US" && o.currency === "USD" && o.inStock && !o.stale && !["tcgplayer", "ebay", "amazon"].includes(o.source));
+      const stores = new Set(rows.map((o) => o.source)).size;
+      return stores ? `From ${money(Math.min(...rows.map((o) => o.cents)))} at ${stores} US ${stores === 1 ? "store" : "stores"}` : "No US store in stock today";
+    })
     .replace(/\{\{card:(\d+)\}\}/g, (_, id) => {
       const p = productById(Number(id));
       return p ? `<a href="/card/${p.slug}">${escapeHtml(shortName(p.name))}</a>` : "";
