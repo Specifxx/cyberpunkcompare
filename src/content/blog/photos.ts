@@ -5,7 +5,7 @@
 export const BLOG_PHOTOS: Record<string, number[]> = {
   "cyberpunk-tcg-2027-events-and-set-2-dates": [714495, 714499, 727957],
   "cyberpunk-tcg-beta-prices-before-retail-release": [714346, 714330, 714331],
-  "cyberpunk-tcg-beta-vs-retail-booster-box": [714494, 714495],
+  "cyberpunk-tcg-beta-vs-retail-booster-box": [714346, 714495],
   "cyberpunk-tcg-black-friday-2026": [714494, 714497, 714498],
   "cyberpunk-tcg-edgerunners-burn-bright-set-2": [739096, 739097, 739098],
   "cyberpunk-tcg-gift-guide-what-to-buy": [714494, 714497, 714498],
