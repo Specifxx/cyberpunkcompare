@@ -1,7 +1,7 @@
 {
  "v": 1,
  "site": "cyberpunk",
- "generatedAt": "2026-12-31T06:28:19.552Z",
+ "generatedAt": "2027-01-01T07:00:01.043Z",
  "links": {
   "US": {
    "deals": "https://cyberpunkcompare.com/black-friday",
@@ -19,9 +19,9 @@
    "currency": "USD",
    "store": "Topspot Cards",
    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714495_200w.jpg",
-   "refCents": 11442,
+   "refCents": 11260,
    "refLabel": "TCGplayer market price",
-   "savingPct": 16
+   "savingPct": 15
   }
  ]
 }
