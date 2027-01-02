@@ -3453,3 +3453,13 @@ Owner, on mydextcg.com's search bar: "if you like search a set or a card number,
 - `lib/card-find.ts` (set names, codes, mistyped words) is the same file on DexCompare, MTG Compare and the sealed card sites; change all of them. `search-sets.ts` is the same on
   the sealed ones. The ideas are common to every card search; the words and the code are ours.
 - `tests/card-find.test.ts`, `tests/search-sets.test.ts`.
+
+## 2027-01-02: A release timeline and a market page
+
+Owner, on cardwatch.net, mydextcg.com, tcgcompare.com and pokeprice.gg: "I want you to implement all of these features in one pass and deploy it in one go."
+
+- **Release calendar as a timeline:** what is coming, month by month, soonest first, with a countdown to the next date and links that jump to a month.
+- **`/market`:** the week in one page, counted from our own history: how many products are in stock, how many cost less or more than seven days ago, the sets and the biggest
+  moves. A week's change needs two shops on both days; a move over 40% is left out as a listing mistake. It counts and dates, and never says where a price will go. Seven days
+  only, because longer history is a member feature. No shop is named as the cheapest.
+- `lib/release-timeline.ts`, `lib/market-board.ts`, `lib/market-data.ts` and both pages are the same files on the seven sealed card sites. `tests/market-timeline.test.ts`.
