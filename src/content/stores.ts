@@ -278,4 +278,9 @@ export const STORES: StoreConfig[] = [
   { key: "waywardcitygames", name: "Wayward City Games", base: "https://waywardcitygames.net", market: "US", collections: ["cyberpunk-tcg"], kind: "sealed" },
   { key: "zenithtcg", name: "Zenith TCG", base: "https://zenithtcg.com", market: "US", collections: ["cyberpunk"], kind: "sealed" },
   { key: "cardlandmarket", name: "Cardland Market", base: "https://cardlandmarket.com", market: "US", collections: ["cyberpunk"], kind: "sealed" },
+  // UK and EU sweep, 2 Jan 2027: read and vetted first (DECISIONS.md).
+  { key: "hullpops", name: "Hull Pops", base: "https://hullpops.co.uk", market: "UK", collections: ["cyberpunk-tcg"], kind: "both" },
+  { key: "pixelandblock", name: "Pixel and Block", base: "https://pixelandblock.co.uk", market: "UK", collections: ["cyberpunk-tcg"], kind: "sealed" },
+  { key: "tcggroup", name: "TCG Group", base: "https://tcggroup.co.uk", market: "UK", collections: ["cyberpunk", "cyberpunk-single"], kind: "both" },
+  { key: "vaultofdelights", name: "Vault of Delights", base: "https://vaultofdelights.com", market: "EU", collections: ["cyberpunk-tcg"], kind: "sealed" },
 ];
