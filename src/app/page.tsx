@@ -70,11 +70,11 @@ export const revalidate = 21600;
 const waysIn = (): Way[] => [
   ...(SITE.sealedOnly ? [{ href: "/sealed/booster-box", label: "Booster boxes", icon: "box" as const }] : [{ href: "/cards", label: "All cards", icon: "grid" as const }]),
   { href: "/sealed/case", label: "Cases", icon: "pack" },
-  { href: "/sealed", label: "Sealed", icon: "tin" },
   ...(SITE.kits && kitsOn() ? [{ href: "/kits", label: "Kits", icon: "gift" as const }] : []),
   { href: "/tools/deal-finder", label: "Deals", icon: "tag" },
   { href: "/sets", label: "Sets", icon: "sets" },
   { href: "/preorders", label: "Pre-orders", icon: "calendar" },
+  { href: "/events", label: "Events", icon: "calendar" },
 ];
 
 // The page, in RiftCompare's order (owner, 2026-11-03: "the way they structure
